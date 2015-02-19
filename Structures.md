@@ -13,5 +13,5 @@
 ### Villages
 * Villages are generated more often
 * Villages are generated in more biomes and with different blocks
-* There is a config file (with a GUI) for configuring the above. (In the Minecraft main menu click "Mods", select our mod and press the config button)
+* There is a config file (with a GUI) for configuring the above. (In the Minecraft main menu click "Mods", select our mod and press the config button.)
 
