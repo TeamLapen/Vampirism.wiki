@@ -10,9 +10,11 @@
 * Mobs that were bitten and gave blood are converted to a vampire version with another texture
 * Blood can be stored in blood bottles and be consumed later
 ## Vampire NPC Mob
+***
 * Vampire (attacks Players as long as they don't have a high vampire level, also attack villagers and convert them to Vampires
 * Only spawn at night, take sunburn damage during the day
 ## Vampire Hunter NPC Mob
+***
 * Vampire hunter (attacks Vampires and players with a vampire level higher than 3, generated in villages and spawned randomly in the world )
 * Vampire hunter in villages stay in them and defend it from Vampires and Vampire Players
 
