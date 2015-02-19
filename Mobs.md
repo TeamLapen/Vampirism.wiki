@@ -1,0 +1,11 @@
+## Vampire Player
+***
+* Player have different Vampire levels
+* Speed, damage, jump height and health are increased depending on the level
+*  Player gets a night vision effect which gets stronger with higher levels
+*  The players foodbar is replaced by a blood bar
+* Blood is consumed over time
+* Enough blood or blood shortage is treated similar to the food level effects
+* Players with level >0 can suck blood from mob, depending on the mob, the player gets blood added, hurt, or poisoned
+* Mobs that were bitten and gave blood are converted to a vampire version with another texture
+* Blood can be stored in blood bottles and be consumed later
