@@ -2,7 +2,7 @@
 ***
 ### Blood Altar Tier 2
 * Used for level up between level 1 and 3
-* Has to be filled with blood
+* Has to be filled with blood (at night)
 
 ## Modified Vanilla Minecraft structures
 ***
