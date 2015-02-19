@@ -1,5 +1,9 @@
 ## New Structures for the Mod  
 ***
+### BloodAltar
+* Used to start the first ritual
+* Generated in swamps and forests
+
 ### Blood Altar Tier 2
 * Used for level up between level 1 and 3
 * Has to be filled with blood (at night)
