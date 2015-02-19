@@ -4,8 +4,7 @@ Welcome to the Vampirism wiki! This is a work in progress, so feel free to conta
 ## What is the Vampirism mod?
 ***
 This mod allows you to become a vampire in Minecraft.  
-See the Minecraft forum for a description:
-Vampirism link TBD
+See the Minecraft forum for more complete description: Vampirism link TBD
 ## Downloads
 ***
 Still in development, no public downloads yet.
