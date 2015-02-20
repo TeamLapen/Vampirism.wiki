@@ -2,7 +2,7 @@
 ***
 ### BloodAltar
 * Used to start the first ritual
-* Generated in swamps and forests
+* Generated in swamps and roofed forests
 
 
 ## Modified Vanilla Minecraft structures
