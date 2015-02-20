@@ -11,6 +11,6 @@ You will start out as a regular player. Explore the villages and find the Vampir
 
 Once you become a Vampire, one of your main sources of blood (at least the best source) is villagers and you should find plenty of those. Watch out though, there are still Vampires that may attack you, same as when you are a regular player. The Vampire Hunters will not, when you are a level 1 Vampire.
 
-As a Vampire, you need to watch how much blood you have. Suck blood from Villagers and from some mobs to get more blood. You will know which mobs you can't get blood from, as you will receive damage trying to suck their blood. You start at level 1 (see the HUD for your level). You will have improved jump, health, and attack.   
+As a Vampire, you need to watch how much blood you have. Suck blood from Villagers and from some mobs to get more blood. You can store extra blood in Blood Bottle. You transfer blood between the Blood Bottle and the Blood Bar with right click and shift right click on the mouse. You will know which mobs you can't get blood from, as you will receive damage trying to suck their blood. You start at level 1 (see the HUD for your level). You will have improved jump, health, and attack.   
 
 You will need to upgrade the Blood Altar to Tier 2, to advance to higher levels. TBD how to upgrade. When you get above a certain level, the Vampires will no longer attack you.
