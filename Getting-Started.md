@@ -7,7 +7,7 @@ Vampirism is a mod that adds a whole new way of playing Minecraft. You may have 
 
 You may want to explore more than normal, which is why I suggest installing a few other mods that help with that. Some kind of mapping mod to help you find your way around and something that gives you a few more inventory slots is a good idea. To encourage exploration, we have added more villages in more biomes. The villages in swamps are especially interesting.
 
-You will start out as a regular player. Explore the villages and find the Vampire's Fear sword. As a regular player, Vampire Hunters will not attack you but the Vampires will. Use the Vampire's Fear against them and collect their blood. Also look in swamps for the Blood Altar. When you have the sword full of blood, perform the ritual with the Vampire's Fear sword and Blood Altar to become a Vampire.   
+You will start out as a regular player. Explore the villages and find the Vampire's Fear sword. You can also craft a Vampire's Fear sword with four Vampire Fang collected as drops from killing vampires. As a regular player, Vampire Hunters will not attack you but the Vampires will. Use the Vampire's Fear against them and collect their blood. Also look in swamps for the Blood Altar. When you have the sword full of blood, perform the ritual with the Vampire's Fear sword and Blood Altar to become a Vampire.   
 
 Once you become a Vampire, one of your main sources of blood (at least the best source) is villagers and you should find plenty of those. Watch out though, there are still Vampires that may attack you, same as when you are a regular player. The Vampire Hunters will not, when you are a level 1 Vampire.
 
