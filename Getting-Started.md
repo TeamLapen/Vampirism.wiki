@@ -13,4 +13,6 @@ Once you become a Vampire, one of your main sources of blood (at least the best 
 
 As a Vampire, you need to watch how much blood you have. Suck blood from Villagers and from some mobs to get more blood. You can store extra blood in Blood Bottle. You transfer blood between the Blood Bottle and the Blood Bar with right click and shift right click on the mouse. You will know which mobs you can't get blood from, as you will receive damage trying to suck their blood. You start at level 1 (see the HUD for your level). You will have improved jump, health, and attack.   
 
-You will need to upgrade the Blood Altar to Tier 2, to advance to higher levels. TBD how to upgrade. When you get above a certain level, the Vampires will no longer attack you.
+You will need to upgrade the Blood Altar to Tier 2, to advance to higher levels. TBD how to upgrade. When you get above a certain level, the Vampires will no longer attack you, but the Vampire Hunters will. As you advance your abilities improve.   
+
+Happy hunting!
