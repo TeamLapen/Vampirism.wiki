@@ -5,6 +5,10 @@ Welcome to the Vampirism wiki! This is a work in progress, so feel free to conta
 ***
 This mod allows you to become a vampire in Minecraft.  
 See the Minecraft forum for more complete description: Vampirism link TBD
+
+## Configuration
+There are a lot of configuration options available for this mod and almost any balance relevant setting is configurable. To change these you can either edit the config file or use the ingame mod options. For the latter click on "Mods" in the Minecraft main menu, then select "Vampirism" and press config. If you have any suggestions how to adjust the balance please tell us.
+
 ## Compatible Mods
 ***
 So far, this mod has been tested with NEI, Adventure Backpack, and Journey Map.
