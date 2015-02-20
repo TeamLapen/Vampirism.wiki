@@ -9,7 +9,7 @@ You may want to explore more than normal, which is why I suggest installing a fe
 
 You will start out as a regular player. Explore the villages and find the Vampire's Fear sword. As a regular player, Vampire Hunters will not attack you but the Vampires will. Use the Vampire's Fear against them and collect their blood. Also look in swamps for the Blood Altar. When you have the sword full of blood, perform the ritual with the Vampire's Fear sword and Blood Altar to become a Vampire.   
 
-Once you become a Vampire, one of your main sources of blood (at least the best source) is villagers and you should find plenty of those. Watch out though, are still Vampires that may attack you, same as when you are a regular player. The Vampire Hunters will not, when you are a level 1 Vampire.
+Once you become a Vampire, one of your main sources of blood (at least the best source) is villagers and you should find plenty of those. Watch out though, there are still Vampires that may attack you, same as when you are a regular player. The Vampire Hunters will not, when you are a level 1 Vampire.
 
 As a Vampire, you need to watch how much blood you have. Suck blood from Villagers and from some mobs to get more blood. You will know which mobs you can't get blood from, as you will receive damage trying to suck their blood. You start at level 1 (see the HUD for your level). You will have improved jump, health, and attack.   
 
