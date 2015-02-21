@@ -9,4 +9,4 @@ You collect these when you kill a Vampire. You can use it to craft Vampire's Fea
 ##Blocks:
 ###Blood Altar Tier 2
 Used for leveling see [Getting Started](https://github.com/TeamLapen/Vampirism/wiki/Getting-Started)
-TBA recipe
+![Blood Altar Tier 2](https://dl.dropboxusercontent.com/u/77721781/bloodAltarTier2.PNG)
