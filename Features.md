@@ -13,5 +13,6 @@ _We will probably move the planned/implemented list from the forum here, since t
 * Cool and easy to use skill system to toggle some higher level skills (e.g. regeneration, but higher blood usage or later a bat transformation) [_more_](https://twitter.com/maxanier/status/577884221852766208)
 * Vampire lords mobs with different levels (level is influenced by the players vampire level). These lords are strong and have minions which fight for them, but you need their drops to level up further
 * Dracula mob, maybe as top tier vampire lord (Not sure if it will be finished until then)
+* A coffin to skip the day
 * Cool new models and textures thanks to LRA_10 who is helping us
 * Some more little stuff and improvements
