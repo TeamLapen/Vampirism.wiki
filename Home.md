@@ -18,4 +18,4 @@ So far, this mod has been tested with NEI, Adventure Backpack, and Journey Map.
 We will update this list if users are interested, and maybe also start a list of incompatible mods.
 ## Downloads
 ***
-Version 0.3: [Github](https://github.com/TeamLapen/Vampirism/releases/tag/v0.3)
+[Github](https://github.com/TeamLapen/Vampirism/releases)
