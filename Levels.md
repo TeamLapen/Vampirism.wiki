@@ -1,0 +1,31 @@
+After becoming a vampire by using the blood altar tier 1 you probably want to rech higher levels.
+To level up you have perform more rituals at different altars, **but always at night**.  
+_The declared blood/item amounts might not be up-to-date._
+
+## Altar Tier 2 (Level 1-3)
+Craft it like this and place it somewhere.
+To use this one you have to fill it with blood (righ click with filled blood bottles). If there is enough blood inside you can rightclick with an empty hand and the blood will be infused into you, making you even stronger.  
+_Required blood amount 1:40,2:70,3:100_  
+## Altar Tier 3
+Not implemented yet  
+## Altar Tier 4 (Level 4+)
+This altar requires a multiblock structure. First craft this block and place it down, then you have to build pillars at defined position. The pillar block type and height varies depending on the level. After the structure is complete, put the required amount of items into the altar, shift right click and wait for the magic to happen.  
+**Do not use shift click to insert the items into the altar, there is a bug in forge for 1.7.10**
+
+| Level | Structure | Pillar blocks | Pure Blood  | Human Heart |
+|-------|-----------|---------------|-------------|-------------|
+| 4     | 1         | StoneBrick    | 0           | 5           |
+| 5     | 1         | Stone Brick   | 1 Purity(1) | 0           |
+| 6     | 1         | Stone Brick   | 1 Purity(1) | 5           |
+| 7     | 1         | Iron Block    | 1 Purity(2) | 0           |
+| 8     | 1         | Iron Block    | 1 Purity(2) | 5           |
+| 9     | 2         | Iron Block    | 1 Purity(3) | 5           |
+| 10    | 2         | Iron Block    | 1 Purity(3) | 5           |
+| 11    | 2         | Gold Block    | 1 Purity(4) | 10          |
+| 12    | 2         | Gold Block    | 1 Purity(4) | 5           |
+| 13    | 2         | Gold Block    | 2 Purity(5) | 0           |
+
+Structure 1:  
+![http://teamlapen.de/projects/vampirism/images/altar4_structure_1.png](http://teamlapen.de/projects/vampirism/images/altar4_structure_1.png)  
+Structure 2: (You have to face north when building it)  
+![http://teamlapen.de/projects/vampirism/images/altar4_structure_2.png](http://teamlapen.de/projects/vampirism/images/altar4_structure_2.png)  
