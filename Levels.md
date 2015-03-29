@@ -1,3 +1,4 @@
+# Levels  
 After becoming a vampire by using the blood altar tier 1 you probably want to rech higher levels.
 To level up you have perform more rituals at different altars, **but always at night**.  
 _The declared blood/item amounts might not be up-to-date._
