@@ -20,3 +20,14 @@
 * Vampire hunter - attacks Vampires and players with a vampire level higher than 3, generated in villages and spawned randomly in the world
 * Vampire hunter in villages stay in them and defend it from Vampires and Vampire Players
 
+## Vampire Lord
+***
+* Spawns rarely in vampire biomes.
+* Occurs in different levels partialy depending on the players level
+* Drops Pure Blood
+* Is very strong and summons minions which fight for him
+
+## Vampire Minion
+***
+* Small and weak creature which sole will is to serve his lord
+* Texture varies depening on his lord
