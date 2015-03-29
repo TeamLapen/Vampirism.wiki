@@ -1,10 +1,10 @@
 # Levels  
-After becoming a vampire by using the blood altar tier 1 you probably want to rech higher levels.
+After becoming a vampire by using the blood altar tier 1 you probably want to reach higher levels.
 To level up you have perform more rituals at different altars, **but always at night**.  
 _The declared blood/item amounts might not be up-to-date._
 
 ## Altar Tier 2 (Level 1-3)
-Craft it like this and place it somewhere.
+[Craft](https://github.com/TeamLapen/Vampirism/wiki/Items-and-Blocks) it and place it somewhere.
 To use this one you have to fill it with blood (righ click with filled blood bottles). If there is enough blood inside you can rightclick with an empty hand and the blood will be infused into you, making you even stronger.  
 _Required blood amount 1:40,2:70,3:100_  
 ## Altar Tier 3
