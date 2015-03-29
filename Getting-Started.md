@@ -12,6 +12,7 @@ As a Vampire, you need to watch how much blood you have. Suck blood by pressing 
 
 To get to higher vampire levels you have to perform different rituals. When you get above a certain level, the Vampires will no longer attack you, but the Vampire Hunters will. As you advance your abilities improve, but some disadvantages like sun damage might appear.
 
+### [What beeing a vampire brings you](https://github.com/TeamLapen/Vampirism/wiki/Vampire-Player-features)  
 ### [How to level up further](https://github.com/TeamLapen/Vampirism/wiki/Levels)
 
 
