@@ -21,9 +21,9 @@ Required for the higher tier rituals.
 ###Blood Altar Tier 2
 Used for leveling.  
 ![Blood Altar Tier 2](https://dl.dropboxusercontent.com/u/77721781/bloodAltarTier2.PNG)  
-### Blood Altar Tier 4
-Used for leveling.
+### Blood Altar Tier 4  
+Used for leveling.  
 ![Crafting: http://teamlapen.de/projects/vampirism/images/crafting_altar4.jpg](http://teamlapen.de/projects/vampirism/images/crafting_altar4.jpg)  
-### Blood Altar Tier 4 Tip
+### Blood Altar Tier 4 Tip  
 Required for Altar Tier 4.  
 ![Crafting: http://teamlapen.de/projects/vampirism/images/crafting_altar4_tip.jpg](http://teamlapen.de/projects/vampirism/images/crafting_altar4_tip.jpg)
