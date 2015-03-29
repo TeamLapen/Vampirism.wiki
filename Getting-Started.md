@@ -12,12 +12,7 @@ As a Vampire, you need to watch how much blood you have. Suck blood by pressing 
 
 To get to higher vampire levels you have to perform different rituals. When you get above a certain level, the Vampires will no longer attack you, but the Vampire Hunters will. As you advance your abilities improve, but some disadvantages like sun damage might appear.
 
-## List of rituals
-###Levels 1-3
-Blood Altar Tier 2: You have to [craft](https://github.com/TeamLapen/Vampirism/wiki/Items-and-Blocks) the altar tier 2, place it down and fill it with blood from blood bottles. Then you can right click it at night to perform the the ritual. The required amount of blood varies on the level you are.
-
-###Levels 4-X:
-Yet to be implemented.
+### [How to level up further](https://github.com/TeamLapen/Vampirism/wiki/Levels)
 
 
 ***
