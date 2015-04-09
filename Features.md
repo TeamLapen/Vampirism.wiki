@@ -15,8 +15,14 @@
 
 ## Planned:
 ***
-Will be added later
+* Bat transformation
+* Improved vampire lord transformation with minions after defeating a main boss like Dracula
+* Another way to become a vampire
+* More types of hunters
+* More vampire skills like reviving fallen mobs
+* PVP
+
 
 ## Implemented:
 ***
-Wil be added later
+To much to list, just browse the wiki or play the mod :)
