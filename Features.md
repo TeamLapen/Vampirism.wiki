@@ -1,5 +1,26 @@
 # Features of Vampirism
 
+### New in version 0.5
+***
+* We changed the way to become a vampire. Instead of using the altar tier 1, you now have to be hit/bitten by a vampire multiple times. Then you receive a potion effect "Sanguinare Vampiris" which lasts a Minecraft day. After the potion has ended you are a vampire. In case you don't want to become one, you can always cancel the effect with a milk bucket.
+* Renamed the Blood Altars (There are only two left which are used to level up)
+* Added a new skill called "revive fallen mobs". Zombies and Skeletons (more mobs might be added in the future) now some times leave a pile of bones when they die. Then you can use this skill to revive the fallen mobs which will then fight for you.
+* Added Bat Transformation Skill. At night you can convert to a bat and fly like in creative mod, but you cannot place or break blocks or use items. Another big disadvantage of the bat is its low health, so avoid hostile creatures. You can toggle it as often as you want, but at sunrise you will be automatically converted back.
+* Added "Summon Bat" skill, which can only be used when in bat mode and has a long cool down. It is designed to be used in multi-player, on activation a lot of bats spawn around you which makes it hard for other players to spot you. On top of that the summoned bats give any non vampire player they hit a short blindness effect. After some time the bats will die.
+* Added a temporary item to skip daytime, since the coffin is not finished yet. It's called "Night Clock", can be crafted and can change the time to nighttime if you are alone in the world.
+* The old Altar Tier 1 is now used as some beacon style altar. Craft yourself the "Leech" sword and fill it with blood by killing villagers or so with it. If you put the filled sword into the "Altar of Saturation", it will act as a beacon and give you a speed boost as well as a saturation effect (you use less blood). But it will slowly deplete the sword, so make sure to refill it regularly.
+* The former Vampire Lord mode has been renamed to "Vampire Rage", a real Vampire Lord Transformation will come with some later update
+
+**Minor changes and fixes:**
+
+* Added different vampire textures
+* Glas Bottles in your hotbar will now be converted to blood bottles if autofill is enabled and blood is added
+* Added a few sound effects
+* Vampire Biome id made configurable as well as resolved some (datawatcher) id conflicts with other mods
+* You can now disable vampire skills in the configs
+* Added support for Version Checker mod
+* Fixed a problem which made you loose all levels if you choose went to the Main Menu instead of respawning after dieing.
+
 ### New in version 0.4:
 ***
 * Villages now react to your behaviour. If you or any other vampire bite too many villagers, the vampire hunters might get really aggressive and summon some aid, so you better start running :) Also more villagers respawn
