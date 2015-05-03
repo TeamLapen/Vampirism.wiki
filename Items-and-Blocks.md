@@ -18,12 +18,16 @@ Required for the higher tier rituals.
 
 
 ##Blocks:
-###Blood Altar Tier 2
+###Blood Altar of Saturation
+This block can act as a beacon and gives you a speed as well as a saturation effect (you consume less blood).
+But to enable this effect, you have to craft yourself a "Leech" sword and fill it with blood by killing villagers or so with it. Then you can insert the sword into the block which enables the effect, but slowly depletes the sword.
+The Block cannot be crafted, but has to be found in swamplands.
+###Blood Altar of Inspiration
 Used for leveling.  
 ![Blood Altar Tier 2](https://dl.dropboxusercontent.com/u/77721781/bloodAltarTier2.PNG)  
-### Blood Altar Tier 4  
+### Blood Altar of Infusion
 Used for leveling.  
 ![Crafting: http://teamlapen.de/projects/vampirism/images/crafting_altar4.jpg](http://teamlapen.de/projects/vampirism/images/crafting_altar4.jpg)  
-### Blood Altar Tier 4 Tip  
+### Blood Altar of Infusion Tip  
 Required for Altar Tier 4.  
 ![Crafting: http://teamlapen.de/projects/vampirism/images/crafting_altar4_tip.jpg](http://teamlapen.de/projects/vampirism/images/crafting_altar4_tip.jpg)
