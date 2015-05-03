@@ -14,7 +14,10 @@ Decreases you sun damage for some time.
 ### Pure Blood
 Is dropped by Vampire Lords in different purity levels depending on the Lords level.  
 Required for the higher tier rituals.
-
+### Night Clock
+Temporary item to skip the day until the coffin is implemented.
+Just craft it and right-click at daytime to change the time to night. It only works if you are the only player in the world.
+![Crafting: http://teamlapen.de/projects/vampirism/images/crafting_night_clock.jpg](http://teamlapen.de/projects/vampirism/images/crafting_night_clock.jpg)
 
 
 ##Blocks:
