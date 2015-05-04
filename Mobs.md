@@ -10,12 +10,12 @@
 
 ## Vampire Lord
 ***
-* Spawns rarely in vampire biomes.
-* Occurs in different levels partialy depending on the players level
+* Spawns rarely in vampire biomes
+* Occurs in different levels partially depending on the players level
 * Drops Pure Blood
 * Is very strong and summons minions which fight for him
 
 ## Vampire Minion
 ***
 * Small and weak creature which sole will is to serve his lord
-* Texture varies depening on his lord
+* Texture varies depending on his lord
