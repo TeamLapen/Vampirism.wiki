@@ -36,11 +36,8 @@
 
 ## Planned:
 ***
-* Bat transformation
 * Improved vampire lord transformation with minions after defeating a main boss like Dracula
-* Another way to become a vampire
 * More types of hunters
-* More vampire skills like reviving fallen mobs
 * PVP
 
 
