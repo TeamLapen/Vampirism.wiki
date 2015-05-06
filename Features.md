@@ -10,6 +10,7 @@
 * Added a temporary item to skip daytime, since the coffin is not finished yet. It's called "Night Clock", can be crafted and can change the time to nighttime if you are alone in the world.
 * The old Altar Tier 1 is now used as some beacon style altar. Craft yourself the "Leech" sword and fill it with blood by killing villagers or so with it. If you put the filled sword into the "Altar of Saturation", it will act as a beacon and give you a speed boost as well as a saturation effect (you use less blood). But it will slowly deplete the sword, so make sure to refill it regularly.
 * The former Vampire Lord mode has been renamed to "Vampire Rage", a real Vampire Lord Transformation will come with some later update
+* Changed the sun damage system. There are now three types of impact of the sun: Nausea, weakness and damage. When you are a lower level vampire you only get the first effect, at high levels you get all of them. By cosuming the suncreen item you can lower the level of impact by one. The damage is implemented as instant damage which is applied every 2 seconds and you can stay 5 seconds in the sun until it starts. 
 
 **Minor changes and fixes:**
 
