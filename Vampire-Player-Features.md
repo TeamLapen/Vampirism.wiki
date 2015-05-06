@@ -11,6 +11,9 @@
 * Blood can be stored in [blood bottles](https://github.com/TeamLapen/Vampirism/wiki/Items-and-Blocks#blood-bottle) and be consumed later
 * The skin is modified slighly if the player is a vampire
 
+## Sun Damage
+There are three types of impact of the sun: Nausea, weakness and damage. When you are a lower level vampire you only get the first effect, at high levels you get all of them. By consuming the suncreen item you can lower the level of impact by one. The damage is implemented as instant damage which is applied every 2 seconds and you can stay 5 seconds in the sun until it starts. 
+
 ## Skills
 As a vampire you get special skills with higher levels. You can for example control the weather as of level 4.  
 To activate this there is a special menu: Hold the middle mouse button pressed and a "skill rose" will pop up, move the mouse in the direction of the desired skill until it's highlighted and release the button.  
