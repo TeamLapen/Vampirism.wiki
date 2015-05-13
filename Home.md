@@ -12,6 +12,12 @@ There are a lot of configuration options available for this mod and almost any b
 If you have any suggestions how to adjust the balance please tell us.  
 _With every update the config is reset to the default to allow us to bring changed balance settings to you, to prevent that, change the "config_mod_version" in the configs to the new version number before starting the game_
 
+## Troubleshooting
+If your game crashes or something does not work, please follow these steps:
+1. Find the Minecraft log file
+If you use the standard Minecraft launcher, the interesting logfile is .minecraft/logs/fml-client-latest.txt. ([How to find the .minecraft folder](http://minecraft.gamepedia.com/.minecraft)). In case you have a server, the interesting log file should be logs/fml-server-latest.txt. If you use another launcher, it might have a function to easily upload or locate log files.
+2. Make a post in the Minecraft Forum thread, describe the problem and either include the log within a spoiler or a Pastebin of it. Alternativly create an issue on Github, or if you can only speak German PM maxanier on the Minecraft Forum.
+
 ## Compatible Mods
 ***
 So far, this mod has been tested with NEI, Adventure Backpack, and Journey Map.
