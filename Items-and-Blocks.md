@@ -14,11 +14,12 @@ Decreases you sun damage for some time.
 ### Pure Blood
 Is dropped by Vampire Lords in different purity levels depending on the Lords level.  
 Required for the higher tier rituals.
-### Night Clock
-Temporary item to skip the day until the coffin is implemented.
-Just craft it and right-click at daytime to change the time to night. It only works if you are the only player in the world.
-_The Bottles in this recipe are Blood Bottles_
-![Crafting: http://teamlapen.de/projects/vampirism/images/crafting_night_clock.jpg](http://teamlapen.de/projects/vampirism/images/crafting_night_clock.jpg)
+### Vampire armor
+The specially designed Vampire armor reduces the influence of the sun on vampires. If fully worn the do not get a confusion effect as well as less instant damage. The armor itself can be compared to vanilla iron armor.
+![Crafing: http://teamlapen.de/projects/vampirism/images/crafting_vampire_helmet.jpg](http://teamlapen.de/projects/vampirism/images/crafting_vampire_helmet.jpg)  
+![Crafing: http://teamlapen.de/projects/vampirism/images/crafting_vampire_chestplate.jpg](http://teamlapen.de/projects/vampirism/images/crafting_vampire_chestplate.jpg)  
+![Crafing: http://teamlapen.de/projects/vampirism/images/crafting_vampire_legging.jpg](http://teamlapen.de/projects/vampirism/images/crafting_vampire_leggings.jpg)  
+![Crafing: http://teamlapen.de/projects/vampirism/images/crafting_vampire_boots.jpg](http://teamlapen.de/projects/vampirism/images/crafting_vampire_boots.jpg)  
 
 
 ##Blocks:
@@ -35,3 +36,8 @@ Used for leveling.
 ### Blood Altar of Infusion Tip  
 Required for Altar Tier 4.  
 ![Crafting: http://teamlapen.de/projects/vampirism/images/crafting_altar4_tip.jpg](http://teamlapen.de/projects/vampirism/images/crafting_altar4_tip.jpg)
+### Coffin
+The coffin can be used to sleep during the day and to set your spawn-point. It is recommend do place it in spot where the sun does not get. You can change the interior color by shift-right-clicking with a dye on it.
+![Crafting: http://teamlapen.de/projects/vampirism/images/crafting_altar4_tip.jpg](http://teamlapen.de/projects/vampirism/images/crafting_coffin.jpg)
+
+Some of this recipes images were created by Flow86's cool [Advanced-Recipe-Generator-Mod](https://github.com/Flow86/Advanced-Recipe-Generator-Mod)
