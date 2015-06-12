@@ -7,6 +7,7 @@
 * Added a vampire armor. The specially designed Vampire armor reduces the influence of the sun on vampires. If fully worn the do not get a confusion effect as well as less instant damage. The armor itself can be compared to vanilla iron armor.  
 * Modified the configuration system. There are now three .config files: vampirism.cfg for general stuff (disable some features, change ids), vampirism_balance.cfg which contains A LOT of options to adjust the balancing of the mod and vampirism_village_biomes.cfg for the biome dependent villages.
 IMPORTANT: This update resets the old configuration, so make sure to reapply all changes.
+Also as of now the vampirism_balance.cfg will be reset with every update to [apply changed balance options](https://github.com/TeamLapen/Vampirism/wiki#configuration).
 * Bitten pigs or cows now drop rotten flesh
 * If you are a vampire and stay in the sun the screen borders slowly turn yellow
 * Several small improvements, bug-fixes and technical changes
