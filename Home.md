@@ -8,9 +8,9 @@ See the Minecraft forum for more complete description: [Here](http://www.minecra
 ### [Getting Started](https://github.com/TeamLapen/Vampirism/wiki/Getting-Started)
 
 ## Configuration
-There are a lot of configuration options available for this mod and almost any balance relevant setting is configurable. To change these you can either edit the config file or use the ingame mod options. For the latter click on "Mods" in the Minecraft main menu, then select "Vampirism" and press config. **After changing something there, it is recommend to restart Minecraft to make sure that the changes are applied**.
+This mod has a lot of configuration and balance options available. There are three different .config files: vampirism.cfg for general stuff (disable some features, change ids), vampirism_balance.cfg which contains A LOT of options to adjust the balancing of the mod and vampirism_village_biomes.cfg for the biome dependent villages. To change these you can either edit the config file directly or use the ingame mod options menu. For the latter click on "Mods" in the Minecraft main menu, then select "Vampirism" and press config. **After changing something there, it is recommend to restart Minecraft to make sure that the changes are applied**.
 If you have any suggestions how to adjust the balance please tell us.  
-_With every update the config is reset to the default to allow us to bring changed balance settings to you, to prevent that, change the "config_mod_version" in the configs to the new version number before starting the game_
+_With every update the vampirism_balance.cfg is reset to allow us to bring changed balance settings to you. If you want to prevent that, change the "config_mod_version" in the vampirism.cfg to the new version number before starting the game_
 
 ## Troubleshooting
 If your game crashes or something does not work, please follow these steps:  
