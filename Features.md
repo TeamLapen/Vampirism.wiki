@@ -10,7 +10,8 @@ IMPORTANT: This update resets the old configuration, so make sure to reapply all
 Also as of now the vampirism_balance.cfg will be reset with every update to [apply changed balance options](https://github.com/TeamLapen/Vampirism/wiki#configuration).
 * Bitten pigs or cows now drop rotten flesh
 * If you are a vampire and stay in the sun the screen borders slowly turn yellow
-* Several small improvements, bug-fixes and technical changes
+* You can now right-click the vampire fang item to inject some vampire blood and get the "Sanguinare Vampiris" effect
+* Several other small improvements, bug-fixes and technical changes
 
 ### New in version 0.5
 ***
