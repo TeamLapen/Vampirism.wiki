@@ -1,5 +1,16 @@
 # Features of Vampirism
 
+### New in version 0.6
+***
+* Added a coffin which allows vampires to sleep during the day and to set their spawn-point. The interior can be colored by shift-right-clicking with a die on it.
+* Removed night-clock
+* Added a vampire armor. The specially designed Vampire armor reduces the influence of the sun on vampires. If fully worn the do not get a confusion effect as well as less instant damage. The armor itself can be compared to vanilla iron armor.  
+* Modified the configuration system. There are now three .config files: vampirism.cfg for general stuff (disable some features, change ids), vampirism_balance.cfg which contains A LOT of options to adjust the balancing of the mod and vampirism_village_biomes.cfg for the biome dependent villages.
+IMPORTANT: This update resets the old configuration, so make sure to reapply all changes.
+* Bitten pigs or cows no drop rotten flesh
+* If you are a vampire and stay in the sun the screen borders slowly turn yellow
+* Several small improvements, bug-fixes and technical changes
+
 ### New in version 0.5
 ***
 * We changed the way to become a vampire. Instead of using the altar tier 1, you now have to be hit/bitten by a vampire multiple times. Then you receive a potion effect "Sanguinare Vampiris" which lasts a Minecraft day. After the potion has ended you are a vampire. In case you don't want to become one, you can always cancel the effect with a milk bucket.
