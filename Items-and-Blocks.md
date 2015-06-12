@@ -40,4 +40,4 @@ Required for Altar Tier 4.
 The coffin can be used to sleep during the day and to set your spawn-point. It is recommend do place it in spot where the sun does not get. You can change the interior color by shift-right-clicking with a dye on it.
 ![Crafting: http://teamlapen.de/projects/vampirism/images/crafting_altar4_tip.jpg](http://teamlapen.de/projects/vampirism/images/crafting_coffin.jpg)
 
-Some of this recipes images were created by Flow86's cool [Advanced-Recipe-Generator-Mod](https://github.com/Flow86/Advanced-Recipe-Generator-Mod)
+Some of these recipes images were created by Flow86's cool [Advanced-Recipe-Generator-Mod](https://github.com/Flow86/Advanced-Recipe-Generator-Mod)
