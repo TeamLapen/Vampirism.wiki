@@ -1,4 +1,13 @@
 # Features of Vampirism
+### New in versions 0.6.1/2
+* Added support for WAILA mod (What am I looking at). Some vampirism related informations are displayed now, e.g. blood amount in the Altar of Inspiration, or the lord of minions, etc.
+* Added option to toggle night-vision (default key: n)
+* Decreased village density default values
+* Added crafting recipe to convert blood bottles back to glass_bottles (if you haven't noticed yet, glass bottles in your hotbar are automatically converted to blood bottles, if auto-fill is enabled)
+* If the vampire biome is disabled in the configuration, you can get vampire orchids by using bonemeal on grass
+* Adjusted timing for sundamage, sleeping etc.
+* Fixed bug which made players have a wider hitbox after converting back from being a vampire
+* A few minor improvements and fixes
 
 ### New in version 0.6
 ***
