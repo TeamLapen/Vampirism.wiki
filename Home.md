@@ -24,4 +24,4 @@ So far, this mod has been tested with NEI, Adventure Backpack, and Journey Map.
 We will update this list if users are interested, and maybe also start a list of incompatible mods.
 ## Downloads
 ***
-[http://teamlapen.de/projects/vampirism/files/](http://teamlapen.de/projects/vampirism/files/)
+[http://minecraft.curseforge.com/mc-mods/233029-vampirism-become-a-vampire](http://minecraft.curseforge.com/mc-mods/233029-vampirism-become-a-vampire)
