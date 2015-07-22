@@ -25,6 +25,6 @@ This altar requires a multiblock structure. First [craft](https://github.com/Tea
 | 13    | 2         | Gold Block    | 2 Purity(5) | 0           |
 
 Structure 1:  
-![http://teamlapen.de/projects/vampirism/images/altar4_structure_1.png](http://teamlapen.de/projects/vampirism/images/altar4_structure_1.png)  
+![https://picload.org/view/iipiwwc/altar4_structure_1.png.html](https://picload.org/image/iipiwwc/altar4_structure_1.png)  
 Structure 2: (You have to face north when building it)  
-![http://teamlapen.de/projects/vampirism/images/altar4_structure_2.png](http://teamlapen.de/projects/vampirism/images/altar4_structure_2.png)  
+![https://picload.org/view/iipiwwp/altar4_structure_2.png.html](https://picload.org/image/iipiwwp/altar4_structure_2.png)  
