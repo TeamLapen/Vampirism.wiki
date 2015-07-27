@@ -11,7 +11,7 @@ _Required blood amount 1:40,2:70,3:100_
 This altar requires a multiblock structure. First [craft](https://github.com/TeamLapen/Vampirism/wiki/Items-and-Blocks#blood-altar-of-infusion) this block and place it down, then you have to build pillars at defined position. The pillar block type and height varies depending on the level, on top has to be a [tip](https://github.com/TeamLapen/Vampirism/wiki/Items-and-Blocks#blood-altar-of-infusion-tip) each. Make sure there are no other blocks (e.g. grass) in the area. After the structure is complete, put the required amount of items into the altar, shift right click and wait for the magic to happen.  
 **Do not use shift click to insert the items into the altar, there is a bug in forge for 1.7.10**
 
-| Level | Structure | Pillar blocks | [Pure Blood](https://github.com/TeamLapen/Vampirism/wiki/Items-and-Blocks#pure-blood)  | [Human Heart](https://github.com/TeamLapen/Vampirism/wiki/Items-and-Blocks#human-heart) |
+| At Level | Structure | Pillar blocks | [Pure Blood](https://github.com/TeamLapen/Vampirism/wiki/Items-and-Blocks#pure-blood)  | [Human Heart](https://github.com/TeamLapen/Vampirism/wiki/Items-and-Blocks#human-heart) |
 |-------|-----------|---------------|-------------|-------------|
 | 4     | 1         | StoneBrick    | 0           | 5           |
 | 5     | 1         | Stone Brick   | 1 Purity(1) | 0           |
