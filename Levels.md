@@ -24,6 +24,7 @@ This altar requires a multiblock structure. First [craft](https://github.com/Tea
 | 12    | 2         | Gold Block    | 1 Purity(4) | 5           |
 | 13    | 2         | Gold Block    | 2 Purity(5) | 0           |
 
+Short demonstration video: https://youtu.be/ygGMnnkhDdo
 Structure 1:  
 ![https://picload.org/view/iipiwwc/altar4_structure_1.png.html](https://picload.org/image/iipiwwc/altar4_structure_1.png)  
 Structure 2: (You have to face north when building it)  
