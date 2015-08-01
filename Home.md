@@ -15,10 +15,6 @@ _With every update the vampirism_balance.cfg is reset to allow us to bring chang
 ## Troubleshooting
 https://github.com/TeamLapen/Vampirism/wiki/Troubleshooting
 
-## Compatible Mods
-***
-So far, this mod has been tested with NEI, Adventure Backpack, and Journey Map.
-We will update this list if users are interested, and maybe also start a list of incompatible mods.
 ## Downloads
 ***
 [http://minecraft.curseforge.com/mc-mods/233029-vampirism-become-a-vampire](http://minecraft.curseforge.com/mc-mods/233029-vampirism-become-a-vampire)
