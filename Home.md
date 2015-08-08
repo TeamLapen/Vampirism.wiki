@@ -1,6 +1,8 @@
 # Vampirism Wiki
 ***
 Welcome to the Vampirism wiki! This is a work in progress, so feel free to contact us about anything that seems inaccurate or incomplete.
+## This WIKI might not be up to date anymore. Install [GuideAPI](http://minecraft.curseforge.com/mc-mods/228832-guide-api) and check the in-game guide book instead 
+
 ## What is the Vampirism mod?
 ***
 This mod allows you to become a vampire in Minecraft.  
