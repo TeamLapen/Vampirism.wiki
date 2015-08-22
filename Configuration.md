@@ -4,7 +4,7 @@ There are three different .config files:
 _vampirism.cfg_ for general stuff (disable some features, change ids)  
 _vampirism_balance.cfg_ which contains A LOT of options to adjust the balancing of the mod  
 _vampirism_village_biomes.cfg_ for the biome dependent villages  
-You can also adjust the blood values, take a look here. 
+You can also adjust the blood values, take a look [here](https://github.com/TeamLapen/Vampirism/wiki/Biteable-Creatures). 
 
 You can change them by either editing the files in your .minecraft/config folder manually  
 or use the in-game menu to edit the main and the balance settings (Main Menu -> Mods -> Vampirism -> Config).
