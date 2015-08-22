@@ -1,0 +1,13 @@
+* [Home](https://github.com/TeamLapen/Vampirism/wiki)
+* [Getting Started](https://github.com/TeamLapen/Vampirism/wiki/Getting-Started)
+* [Guide Book](https://github.com/TeamLapen/Vampirism/wiki/Guide-Book)
+* [Configuration](https://github.com/TeamLapen/Vampirism/wiki/Configuration)
+* [Troubleshooting](https://github.com/TeamLapen/Vampirism/wiki/Troubleshooting)
+* [Biteable Creatures](https://github.com/TeamLapen/Vampirism/wiki/Biteable-Creatures)
+* Old information
+   * [Mobs](https://github.com/TeamLapen/Vampirism/wiki/Mobs)
+   * [Items and Blocks](https://github.com/TeamLapen/Vampirism/wiki/Items-and-Blocks)
+   * [Levels](https://github.com/TeamLapen/Vampirism/wiki/Levels)
+   * [Vampire Player](https://github.com/TeamLapen/Vampirism/wiki/Vampire-Player-Features)
+   * [Structures](https://github.com/TeamLapen/Vampirism/wiki/Structures)
+   * [Weapons](https://github.com/TeamLapen/Vampirism/wiki/Weapons)
