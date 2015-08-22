@@ -1,22 +1,23 @@
 # Vampirism Wiki
 ***
 Welcome to the Vampirism wiki! This is a work in progress, so feel free to contact us about anything that seems inaccurate or incomplete.
-## This WIKI might not be up to date anymore. Install [GuideAPI](http://minecraft.curseforge.com/mc-mods/228832-guide-api) and check the in-game guide book instead 
 
 ## What is the Vampirism mod?
 ***
 This mod allows you to become a vampire in Minecraft.  
-See the Minecraft forum for more complete description: [Here](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/wip-mods/2364443-vampirism-become-a-vampire)  
-### [Getting Started](https://github.com/TeamLapen/Vampirism/wiki/Getting-Started)
+See the Minecraft forum for more complete description: [Here](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/wip-mods/2364443-vampirism-become-a-vampire)    
 
-## Configuration
-This mod has a lot of configuration and balance options available. There are three different .config files: vampirism.cfg for general stuff (disable some features, change ids), vampirism_balance.cfg which contains A LOT of options to adjust the balancing of the mod and vampirism_village_biomes.cfg for the biome dependent villages. To change these you can either edit the config file directly or use the ingame mod options menu. For the latter click on "Mods" in the Minecraft main menu, then select "Vampirism" and press config. **After changing something there, it is recommend to restart Minecraft to make sure that the changes are applied**.
-If you have any suggestions how to adjust the balance please tell us.  
-_With every update the vampirism_balance.cfg is reset to allow us to bring changed balance settings to you. If you want to prevent that, change the "config_mod_version" in the vampirism.cfg to the new version number before starting the game_
 
-## Troubleshooting
-https://github.com/TeamLapen/Vampirism/wiki/Troubleshooting
+## [Getting Started](https://github.com/TeamLapen/Vampirism/wiki/Getting-Started)
 
-## Downloads
-***
-[http://minecraft.curseforge.com/mc-mods/233029-vampirism-become-a-vampire](http://minecraft.curseforge.com/mc-mods/233029-vampirism-become-a-vampire)
+## [Configuration](https://github.com/TeamLapen/Vampirism/wiki/Configuration)
+
+## [Troubleshooting](https://github.com/TeamLapen/Vampirism/wiki/Troubleshooting)
+
+## [Biteable Creatures](https://github.com/TeamLapen/Vampirism/wiki/Biteable-Creatures)
+
+## [Download](http://minecraft.curseforge.com/mc-mods/233029-vampirism-become-a-vampire)
+
+## [Guide Book](https://github.com/TeamLapen/Vampirism/wiki/Guide-Book)
+
+### Created by maxanier, Mistadon and wildbill22
