@@ -1,4 +1,5 @@
 # Features of Vampirism
+## This page probably won't be updated, since there is so much stuff. Just use the in-game guide book, look for mod spotlights or take a look on the Forum Thread
 ### New in versions 0.6.1/2
 * Added support for WAILA mod (What am I looking at). Some vampirism related informations are displayed now, e.g. blood amount in the Altar of Inspiration, or the lord of minions, etc.
 * Added option to toggle night-vision (default key: n)
