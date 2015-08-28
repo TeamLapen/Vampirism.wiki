@@ -11,6 +11,7 @@ To find out an entity's name, spawn one and use the "/vtest entity" command near
 
 These values will overwrite any default values.
 The resulting file should look similar to [here](https://raw.githubusercontent.com/TeamLapen/Vampirism/master/src/main/resources/default_blood_values.txt).  
+If you have added values for a larger amount of modded mobs, please send them to us so we can add them as defaults.  
 
 ## Adding a new convertible creature
 If you want a certain creature to be convertible to a vampire version.  
