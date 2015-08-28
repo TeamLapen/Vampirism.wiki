@@ -1,4 +1,4 @@
-## This WIKI might not be up to date anymore. Install [GuideAPI](http://minecraft.curseforge.com/mc-mods/228832-guide-api) and check the in-game guide book instead 
+## Any content specific information on this wiki might not be up-to-date anymore. Check the [Guide Book](https://github.com/TeamLapen/Vampirism/wiki/Guide-Book) instead!
 
 ## Overview
 Vampirism is a mod that adds a whole new way of playing Minecraft. You may have previously spent a lot of time avoiding mobs, but as a Vampire, you will develop a thirst for killing :)   
