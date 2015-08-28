@@ -1,3 +1,5 @@
+### Any content specific information on this wiki might not be up-to-date anymore. Check the [Guide Book](https://github.com/TeamLapen/Vampirism/wiki/Guide-Book) instead!
+ 
 ## Vampire NPC Mob
 ***
 * Vampire - attacks Players as long as they don't have a high vampire level, also attack villagers and convert them to Vampires
