@@ -1,3 +1,5 @@
+## Any content specific information on this wiki might not be up-to-date anymore. Check the [Guide Book](https://github.com/TeamLapen/Vampirism/wiki/Guide-Book) instead!
+
 # Levels  
 After becoming a vampire (see [Getting Started](https://github.com/TeamLapen/Vampirism/wiki/Getting-Started)) you probably want to reach higher levels.
 To level up you have perform more rituals at different altars, **but always at night**.  
