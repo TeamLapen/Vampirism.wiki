@@ -1,3 +1,5 @@
+### Any content specific information on this wiki might not be up-to-date anymore. Check the [Guide Book](https://github.com/TeamLapen/Vampirism/wiki/Guide-Book) instead!
+ 
 ##Items
 ### Blood Bottle
 Holds blood to tide you over when not out hunting. You can transfer blood to the blood bar with a right click of the mouse. Transfer extra blood to the bottle with shift + right click. Enable auto mode, (press B) to automatically transfer extra blood to any blood bottle in the visible inventory.  
