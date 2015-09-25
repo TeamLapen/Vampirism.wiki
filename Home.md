@@ -21,6 +21,8 @@ See the Minecraft forum for more complete description: [Here](http://www.minecra
 
 #### [Guide Book](https://github.com/TeamLapen/Vampirism/wiki/Guide-Book)
 
+#### [Commands and Cheats](https://github.com/TeamLapen/Vampirism/wiki/Commands-and-Cheats)
+
 ## How you can help
 If you want to help there are a few things you can do:
 * Give feedback. We love to here your suggestions and your feedback. Just post them in the Forum Thread  
