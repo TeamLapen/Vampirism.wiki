@@ -4,6 +4,7 @@
 * [Configuration](https://github.com/TeamLapen/Vampirism/wiki/Configuration)
 * [Troubleshooting](https://github.com/TeamLapen/Vampirism/wiki/Troubleshooting)
 * [Biteable Creatures](https://github.com/TeamLapen/Vampirism/wiki/Biteable-Creatures)
+* [Commands and Cheats](https://github.com/TeamLapen/Vampirism/wiki/Commands-and-Cheats)
 * Old information
    * [Mobs](https://github.com/TeamLapen/Vampirism/wiki/Mobs)
    * [Items and Blocks](https://github.com/TeamLapen/Vampirism/wiki/Items-and-Blocks)
