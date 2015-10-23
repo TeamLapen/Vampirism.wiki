@@ -1,4 +1,4 @@
-# Advanced Vampire Hunter Names and Faces
+# Advanced Vampire Hunter Names and Faces [WIP]
 To make the advanced vampire hunters more unique their names and faces are chosen from a list of contributors, supporters and patreons.
 
 ![https://picload.org/view/pocrcpa/crynnu1w0aa9jkr.png.html](https://picload.org/image/pocrcpa/crynnu1w0aa9jkr.png)
