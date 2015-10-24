@@ -16,3 +16,4 @@ Since the textures are dynamically generated they also update if you change your
 
 ### Current list
 The list itself is retrieved online so we can quickly add or remove things from it. You can see the current version [here](https://github.com/TeamLapen/Vampirism/blob/1.7.10/src/main/resources/supporters.txt).  
+If you think that any name or face on the list does not fit, please make a post or PM on the Minecraft Forum  
