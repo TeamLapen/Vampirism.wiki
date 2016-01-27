@@ -13,6 +13,12 @@ or use the in-game menu to edit the main and the balance settings (Main Menu -> 
 This file contains the main options. You can change id values, change some gameplay options or adjust the gui position.
 You can also disable some parts of the mod, but it is not guaranteed that everything works fine and is balanced then.
 There is also a "vampire_realism_mode" which will be extended in the future. For now it e.g. gives creatures a sanguinare effect before they are converted.
+###Examples
+**Sundamage Dimensions**
+It is possible to specify if you receive sundamge in each individual dimension.
+You can set a default for unspecified dimension (sundamage_default).
+You can specify sundamage for a dimension by adding ":<1/0>" to sundamge_dims (e.g. "5:1" to enable sundamage in dim 5). Use one line/String for each dimension.
+You can find out the dimension you are in game with "/vampirism currentDimension".
 
 ## vampirism_balance.cfg
 This file contains a ton of balance options. If you don't like things, take a look if you can adjust them there.  
