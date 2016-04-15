@@ -1,5 +1,7 @@
-# Skills TODO Images
+# Skills
 When leveling up you will get some skill points which you can use to unlock some useful skills. Press 'P' (Check your key-bindings) to open the selection GUI.  
+![Vampire Skill Menu](https://picload.org/image/rgrlicoo/2016-04-15_19.22.06.png)  
+_Vampire Skills_
 
 ## Actions
 Some of these skills will allow you to use "Actions", if you have unlocked one (e.g. "Regeneration") hold 'R' down and keep it pressed.  
