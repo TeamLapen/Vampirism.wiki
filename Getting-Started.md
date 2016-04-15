@@ -16,11 +16,15 @@ You might even be able to suck blood from other players, as long as you are comi
 In the beginning you will be a level 1 vampire (the level is displayed above your XP-level) and have improved speed, health and strength.  
 To get to higher vampire levels you have to perform different rituals. As you advance through levels your abilities improve, but some disadvantages like sun damage might appear.
 
+#### [More Information](https://github.com/TeamLapen/Vampirism/wiki/Vampire-Player)
+
 ## First steps - Hunter
 To become a vampire you will have to find a village, in which a "Vampire Hunter Trainer" lives. You will find some garlic plant behind his house. Use them to craft a "Garlic Injection". (You might want to replant the garlic since it will be useful in the future.)  
 Go inside the trainers house and use the special chair inside to inject your that garlic vaccination. It will make you immune to the Vampire's poisonous "Sanguinare Vampiris" bite. 
 
 This is more or less the only advantage that you will have at that level. But you can train yourself to become stronger and learn some useful skills.
+
+#### [More Information](https://github.com/TeamLapen/Vampirism/wiki/Hunter-Player)
 
 ***
 Happy hunting!
