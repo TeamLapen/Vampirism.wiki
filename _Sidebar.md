@@ -9,7 +9,9 @@
    * [TODO](https://github.com/TeamLapen/Vampirism/wiki/TODO)
    * _Gameplay_
       * [Vampire Player](https://github.com/TeamLapen/Vampirism/wiki/Vampire-Player)
+      * [Vampire Player Leveling](https://github.com/TeamLapen/Vampirism/wiki/Leveling-as-a-Vampire-Player)
       * [Hunter Player](https://github.com/TeamLapen/Vampirism/wiki/Hunter-Player)
+      * [Hunter Player Leveling](https://github.com/TeamLapen/Vampirism/wiki/Leveling-as-a-Hunter-Player)
       * [Skills](https://github.com/TeamLapen/Vampirism/wiki/Skills)
 * **Minecraft 1.7.10**
    * [Getting Started](https://github.com/TeamLapen/Vampirism/wiki/[1.7.10]-Getting-Started)
