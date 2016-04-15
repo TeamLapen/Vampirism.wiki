@@ -1,4 +1,4 @@
-# Skills
+# Skills TODO Images
 When leveling up you will get some skill points which you can use to unlock some useful skills. Press 'P' (Check your key-bindings) to open the selection GUI.  
 
 ## Actions
