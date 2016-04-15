@@ -1,5 +1,6 @@
 * [Home](https://github.com/TeamLapen/Vampirism/wiki)
 * Minecraft 1.9
+   * [Getting Started](https://github.com/TeamLapen/Vampirism/wiki/Getting-Started)
 * Minecraft 1.7.10
    * [Getting Started](https://github.com/TeamLapen/Vampirism/wiki/[1.7.10]-Getting-Started)
    * [Guide Book](https://github.com/TeamLapen/Vampirism/wiki/[1.7.10]-Guide-Book)
