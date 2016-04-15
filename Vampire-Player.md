@@ -17,12 +17,13 @@ As a vampire eyes and mouth will look different. You can use the command "/eye <
 Your blood bar works very similar to the food bar except that you have to drink blood and not eat food to fill it.  
 If you have glas bottles or blood bottles in your hotbar when you suck blood from a creature, any blood that does not fit into the bar will be filled in those. You can drink that later.
 
-
 ## Sun Damage
 There are three types of impact of the sun: Nausea, weakness and damage.  
 As of level two you will become weak in the sun, as of level three you will get a nausea effect and if your are level four or higher, you will receive actual damage.  
 Luckily you can sleep in coffins to avoid the daylight and unlock a skill which enables you to see better in the dark.
 
+## Leveling
+More information [here](https://github.com/TeamLapen/Vampirism/wiki/Leveling-as-a-Vampire-Player)
 ## Skills
 Vampire Player can unlock skills. More information [here](https://github.com/TeamLapen/Vampirism/wiki/Skills).
 ### Selection of skills
