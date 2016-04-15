@@ -7,6 +7,9 @@ Welcome to the Vampirism wiki! This is a work in progress, so feel free to conta
 This mod allows you to become a vampire in Minecraft.  
 See the Minecraft forum for more complete description: [Here](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/wip-mods/2364443-vampirism-become-a-vampire)    
 
+<img src="https://picload.org/image/rgrlicod/2016-04-09_23.17.35.png" width="1000">
+
+
 ## Minecraft 1.9
 The version for Minecraft 1.9 is under active development and currently in an alpha state.  
 It is not recommend to use this in a "productive" world, unless you reeaaly want to, since there will be some bugs, missing things or else. But any help testing it is appreciated.  
