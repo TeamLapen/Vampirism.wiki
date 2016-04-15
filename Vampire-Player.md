@@ -24,14 +24,7 @@ As of level two you will become weak in the sun, as of level three you will get 
 Luckily you can sleep in coffins to avoid the daylight and unlock a skill which enables you to see better in the dark.
 
 ## Skills
-When leveling up you will get some skill points which you can use to unlock some useful skills. Press 'P' (Check your key-bindings) to open the selection GUI.  
-### Actions
-Some of these skills will allow you to use "Actions", if you have unlocked one (e.g. "Regeneration") hold 'R' down and keep it pressed.  
-A "skill rose" will pop up, move the mouse in the direction of the desired skill until it's highlighted and release the button. If you don't want so select any skill either release the mouse when nothing is selected or select the red cross.  
-I can really recommend you to switch the key binding to the middle mouse button, because it is a lot easier to use, but conflicts with the Vanilla pick block.  
-
-All skills have a cooldown time, you can only activate it if it is not in cooldown mode. Some skills also have a duration, then you can deactivate the skill if you do not need it anymore by selecting it again to decrease the cooldown time.
-
+Vampire Player can unlock skills. More information [here](https://github.com/TeamLapen/Vampirism/wiki/Skills).
 ### Selection of skills
 #### Bat Transformation
 At night you can convert to a bat and fly like in creative mod, but you cannot place or break blocks or use items. Another big disadvantage of the bat is its low health, so avoid hostile creatures. You can toggle it as often as you want, but at sunrise you will be automatically converted back.
