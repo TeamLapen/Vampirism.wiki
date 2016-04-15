@@ -19,15 +19,15 @@ The points each pillar piece add depend of the block inside: Stone Brick: 1, Iro
 One pillar has to be filled with one an the same material and can have a maximum height of 3 blocks.  
 
 #### Requirements
-| For Level | Structure | Pillar blocks | [Pure Blood](https://github.com/TeamLapen/Vampirism/wiki/[1.7.10]-Items-and-Blocks#pure-blood)  | [Human Heart](https://github.com/TeamLapen/Vampirism/wiki/[1.7.10]-Items-and-Blocks#human-heart) |
-|-------|-----------|---------------|-------------|-------------|
-| 5     | 8         | StoneBrick    | 0           | 5           |
-| 6     | 17        | Stone Brick   | 1 Purity(1) | 0           |
-| 7     | 16        | Stone Brick   | 1 Purity(1) | 5           |
-| 8     | 26        | Iron Block    | 1 Purity(2) | 0           |
-| 9     | 35        | Iron Block    | 1 Purity(2) | 5           |
-| 10    | 44        | Iron Block    | 1 Purity(3) | 5           |
-| 11    | 54        | Iron Block    | 1 Purity(3) | 10          |
-| 12    | 63        | Gold Block    | 1 Purity(4) | 10          |
-| 13    | 72        | Gold Block    | 2 Purity(4) | 0           |
-| 14    | 92        | Gold Block    | 2 Purity(5) | 0           |
+| For Level | Structure | [Pure Blood](https://github.com/TeamLapen/Vampirism/wiki/[1.7.10]-Items-and-Blocks#pure-blood)  | [Human Heart](https://github.com/TeamLapen/Vampirism/wiki/[1.7.10]-Items-and-Blocks#human-heart) |
+|-------|-----------|-------------|-------------|
+| 5     | 8         | 0           | 5           |
+| 6     | 17        | 1 Purity(1) | 0           |
+| 7     | 16        | 1 Purity(1) | 5           |
+| 8     | 26        | 1 Purity(2) | 0           |
+| 9     | 35        | 1 Purity(2) | 5           |
+| 10    | 44        | 1 Purity(3) | 5           |
+| 11    | 54        | 1 Purity(3) | 10          |
+| 12    | 63        | 1 Purity(4) | 10          |
+| 13    | 72        | 2 Purity(4) | 0           |
+| 14    | 92        | 2 Purity(5) | 0           |
