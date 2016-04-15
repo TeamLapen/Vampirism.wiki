@@ -7,21 +7,44 @@ Welcome to the Vampirism wiki! This is a work in progress, so feel free to conta
 This mod allows you to become a vampire in Minecraft.  
 See the Minecraft forum for more complete description: [Here](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/wip-mods/2364443-vampirism-become-a-vampire)    
 
-## Links
+## Minecraft 1.9
+The version for Minecraft 1.9 is under active development and currently in an alpha state.  
+It is not recommend to use this in a "productive" world, unless you reeaaly want to, since there will be some bugs, missing things or else. But any help testing it is appreciated.  
+There currently is no in-game guide book and this wiki is not complete so it is recommend to install a mod like [Just Enough Items](http://minecraft.curseforge.com/projects/just-enough-items-jei?gameCategorySlug=mc-mods&projectID=238222) to be able to see the recipes. 
+Please make sure to always use a more or less up-to-date version of Forge 1.9, since there is no recommend version of it yet.  
+Also please report any issues you face on the Minecraft Forum Thread  
 
-#### [Getting Started](https://github.com/TeamLapen/Vampirism/wiki/Getting-Started)
+### Links
+##### [Getting Started](https://github.com/TeamLapen/Vampirism/wiki/Getting-Started)
 
-#### [Configuration](https://github.com/TeamLapen/Vampirism/wiki/Configuration)
+##### [Configuration](https://github.com/TeamLapen/Vampirism/wiki/Configuration)
 
-#### [Troubleshooting](https://github.com/TeamLapen/Vampirism/wiki/Troubleshooting)
+##### [Troubleshooting](https://github.com/TeamLapen/Vampirism/wiki/Troubleshooting)
 
-#### [Biteable Creatures](https://github.com/TeamLapen/Vampirism/wiki/Biteable-Creatures)
+##### [Biteable Creatures](https://github.com/TeamLapen/Vampirism/wiki/Biteable-Creatures)
 
-#### [Download](http://minecraft.curseforge.com/mc-mods/233029-vampirism-become-a-vampire)
+##### ~~[Download](http://minecraft.curseforge.com/mc-mods/233029-vampirism-become-a-vampire)~~ **1.9 will come very soon**
 
-#### [Guide Book](https://github.com/TeamLapen/Vampirism/wiki/Guide-Book)
+##### [Commands and Cheats](https://github.com/TeamLapen/Vampirism/wiki/Commands-and-Cheats)
 
-#### [Commands and Cheats](https://github.com/TeamLapen/Vampirism/wiki/Commands-and-Cheats)
+
+## Minecraft 1.7.10
+The version for Minecraft 1.7.10 won't be actively developed, but bug-fixes or support will be provided.
+#### Links
+
+##### [Getting Started](https://github.com/TeamLapen/Vampirism/wiki/[1.7.10]-Getting-Started)
+
+##### [Configuration](https://github.com/TeamLapen/Vampirism/wiki/[1.7.10]-Configuration)
+
+##### [Troubleshooting](https://github.com/TeamLapen/Vampirism/wiki/[1.7.10]-Troubleshooting)
+
+##### [Biteable Creatures](https://github.com/TeamLapen/Vampirism/wiki/[1.7.10]-Biteable-Creatures)
+
+##### [Download](http://minecraft.curseforge.com/mc-mods/233029-vampirism-become-a-vampire)
+
+##### [Guide Book](https://github.com/TeamLapen/Vampirism/wiki/[1.7.10]-Guide-Book)
+
+##### [Commands and Cheats](https://github.com/TeamLapen/Vampirism/wiki/[1.7.10]-Commands-and-Cheats)
 
 ## How you can help
 If you want to help there are a few things you can do:
