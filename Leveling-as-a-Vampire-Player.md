@@ -31,3 +31,6 @@ One pillar has to be filled with one an the same material and can have a maximum
 | 12    | 63        | 1 Purity(4) | 10          |
 | 13    | 72        | 2 Purity(4) | 0           |
 | 14    | 92        | 2 Purity(5) | 0           |
+
+![Example Structure](https://picload.org/image/rgrlicoc/2016-04-15_19.25.06.png)  
+_Example Structure_
