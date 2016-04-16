@@ -14,6 +14,8 @@ This list is not meant to be complete nor is it always up-to-date, but it is des
 * More garlic features (e.g. garlic torches to prevent vampires from spawning)
 * Blood potions
 * Vampire Lord/ "Hunter Lord" and minions
+* Make some mod compat with Just Enough Items
+* Translation stuff and bring Crowdin up-to-date
 
 ## Long Term Goals
 //TODO write
