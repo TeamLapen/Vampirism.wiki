@@ -4,7 +4,7 @@ This list is not meant to be complete nor is it always up-to-date, but it is des
 ## Short Term Goals
 * Add Vampire Hunter Skills and Action
 * Add more Vampire Hunter features
-* Add the ability to toggle night vision and implement blood vision
+* ~~Add the ability to toggle night vision and implement blood vision~~
 * Overhaul the villages with hunters and special villagers
 * Add advanced vampires and vampire hunters
 
