@@ -6,7 +6,7 @@ This list is not meant to be complete nor is it always up-to-date, but it is des
 * Add more Vampire Hunter features
 * ~~Add the ability to toggle night vision and implement blood vision~~
 * Overhaul the villages with hunters and special villagers
-* Add advanced vampires and vampire hunters
+* ~~Add advanced vampires and vampire hunters~~
 
 ## Mid Term Goals
 * Readd 1.7.10's castle
