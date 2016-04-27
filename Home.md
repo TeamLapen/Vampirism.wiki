@@ -26,7 +26,7 @@ Also please report any issues you face on the Minecraft Forum Thread
 
 ##### [Biteable Creatures](https://github.com/TeamLapen/Vampirism/wiki/Biteable-Creatures)
 
-##### ~~[Download](http://minecraft.curseforge.com/mc-mods/233029-vampirism-become-a-vampire)~~ **1.9 will come very soon**
+##### [Download](http://minecraft.curseforge.com/projects/vampirism-become-a-vampire/files?filter-game-version=1738749986%3A552&filter-status=1)   
 
 ##### [Commands and Cheats](https://github.com/TeamLapen/Vampirism/wiki/Commands-and-Cheats)
 
