@@ -4,7 +4,13 @@ After becoming a vampire (see Getting Started) you probably want to reach higher
 _The declared item amounts might not be up-to-date_  
 
 ## Level 2-4
-Not implemented yet
+To reach higher levels you have collect some vampire blood (Kill normal vampire NPCs with a stake).  
+If you got enough look around for a normal hunter NPC. Interact with him and a GUI will open.  
+Current required counts to reach  
+Level 2: 4 Vampire Blood  
+Level 3: 8 Vampire Blood  
+Level 4: 12 Vampire Blood  
+
 ## Level 5+
 To level up further you have to do some research first. Craft yourself a "Hunter Table" and open it's GUI. By inspecting some special items you will get some intel/reseach about vampires which you can use to level up at a Vampire Hunter Trainer in a village. 
 
