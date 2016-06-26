@@ -1,9 +1,11 @@
 # Hunter Player
 ***
 ## Traits 
-* Players are immune to the vampires poisonous "Sanuinare Vampiris" bite
-* Player can have different Hunter levels //TODO link
+* Players are immune to the vampires poisonous "Sanguinare Vampiris" bite
+* Player can have different Hunter levels
 * With higher levels the hunters become stronger
+* Can use stakes to e.g. instant kill vampires with below 30% health
+* Normal vampire NPCs killed with a stake will drop "Vampire Blood" which can be used for leveling or in the Blood Potion table (see below)
 
 ## Leveling
 More information [here](https://github.com/TeamLapen/Vampirism/wiki/Leveling-as-a-Hunter-Player) 
