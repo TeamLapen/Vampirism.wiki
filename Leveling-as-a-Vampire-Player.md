@@ -4,12 +4,12 @@ After becoming a vampire (see [Getting Started](https://github.com/TeamLapen/Vam
 To level up you have perform more rituals at different altars, **but always at night**.  
 _The declared blood/item amounts might not be up-to-date._
 
-## Altar of Inspiration (Level 2-4)
+## Altar of Inspiration (To reach level 2-4)
 Craft Altar of Infusion  and place it somewhere.
 To use this one you have to fill it with blood (right-click with filled blood bottles). If there is enough blood inside you can sneak - right-click with an empty hand and the blood will be infused into you, making you even stronger.  
 _Required blood amount 1:40,2:70,3:100_  
 
-## Altar of Infusion (Level 5+)
+## Altar of Infusion (To reach level 5+)
 This altar requires a multiblock structure. First the main block (Altar of Infusion) this block and place it down, then you have to build "Altar Pillars" around it and fill them with special blocks (right click it while holding them). The pillar filling type and height varies depending on the level, on top has to be a Altar Tip each. Make sure there are no other blocks (e.g. grass) in the area. After the structure is complete, put the required amount of items into the altar, sneak right click and wait for the magic to happen.  
 
 #### Structure Points
