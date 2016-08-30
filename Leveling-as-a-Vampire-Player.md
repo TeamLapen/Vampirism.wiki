@@ -5,7 +5,7 @@ To level up you have perform more rituals at different altars, **but always at n
 _The declared blood/item amounts might not be up-to-date._
 
 ## Altar of Inspiration (To reach level 2-4)
-Craft Altar of Infusion  and place it somewhere.
+Craft Altar of Inspiration  and place it somewhere.
 To use this one you have to fill it with blood (right-click with filled blood bottles). If there is enough blood inside you can sneak - right-click with an empty hand and the blood will be infused into you, making you even stronger.  
 _Required blood amount 1:40,2:70,3:100_  
 
