@@ -19,7 +19,7 @@ To get to higher vampire levels you have to perform different rituals. As you ad
 #### [More Information](https://github.com/TeamLapen/Vampirism/wiki/Vampire-Player)
 
 ## First steps - Hunter
-To become a vampire you will have to find a village, in which a "Vampire Hunter Trainer" lives. You will find some garlic plant behind his house. Use them to craft a "Garlic Injection". (You might want to replant the garlic since it will be useful in the future.)  
+To become a vampire hunter you will have to find a village, in which a "Vampire Hunter Trainer" lives. You will find some garlic plant behind his house. Use them to craft a "Garlic Injection". (You might want to replant the garlic since it will be useful in the future.)  
 Go inside the trainers house and use the special chair inside to inject your that garlic vaccination. It will make you immune to the Vampire's poisonous "Sanguinare Vampiris" bite. 
 
 This is more or less the only advantage that you will have at that level. But you can train yourself to become stronger and learn some useful skills.
