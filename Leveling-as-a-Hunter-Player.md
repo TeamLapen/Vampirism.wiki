@@ -1,6 +1,6 @@
 # Leveling
 ***
-After becoming a vampire (see Getting Started) you probably want to reach higher levels. To level up you have to train yourself somehow.  
+After becoming a hunter (see Getting Started) you probably want to reach higher levels. To level up you have to train yourself somehow.  
 _The declared item amounts might not be up-to-date_  
 
 ## To reach level 2-4
