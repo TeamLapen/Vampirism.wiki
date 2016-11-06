@@ -18,5 +18,24 @@ Empties your blood bar
 #### help
 Show all subcommands
 
+# Entity selectors (as of version 1.1)
+Vampirism adds a few custom entity selectors, which can be used together with the vanilla ones in commands ("@e[...]").
+
+### Faction - 'vampirism:faction'
+Select all entities that belong to a given faction. Can be inverted.  
+_Example: "/kill @e[vampirism:faction=vampire]"_  
+Kills all vampire players and vampire mobs. 
+_Example 2: "/kill @e[vampirism:faction=!vampire]"_  
+Kills all non vampire players and non vampire mobs.  
+
+### Level - 'vampirism:level'
+Selects all players that are on the given level  
+_Example: "/kill @a[vampirism:level=5,vampirism:faction=vampire]"_  
+Kills all vampire players on level 5. 
+
+### MinLevel/MaxLevel - 'vampirism:minLevel'/'vampirism:maxLevel'
+Selects all players that are at least on the given level/at max on the given level.  
+_Example: "/kill @e[vampirism:minLevel=7]"_  
+Kills all players that are level 7 or higher (vampire and hunter)
 
 
