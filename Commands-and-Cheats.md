@@ -12,7 +12,7 @@ Use _/vampirism level Vampire 10_ to become a vampire of level 10. or _/vampiris
 #### help
 Show all subcommands
 
-## /vtest <subcommand>
+## /vampirism-test <subcommand>
 #### emptyBloodBar  
 Empties your blood bar  
 #### help
