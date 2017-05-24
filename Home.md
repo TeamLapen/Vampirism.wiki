@@ -126,17 +126,18 @@ Welcome to the Vampirism wiki! This is a work in progress, so feel free to conta
 ## What is the Vampirism mod?
 ***
 This mod allows you to become a vampire in Minecraft.  
-See the Minecraft forum for more complete description: [Here](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/wip-mods/2364443-vampirism-become-a-vampire)    
+See the Minecraft forum for more complete description: [Here](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2756555-vampirism-become-a-vampire-release-for-mc-1-10-and)    
 
 <img src="https://picload.org/image/rgrlicod/2016-04-09_23.17.35.png" width="1000">
 
 
-## Minecraft 1.9
-The version for Minecraft 1.9 is under active development and currently in an alpha state.  
-It is not recommend to use this in a "productive" world, unless you reeaaly want to, since there will be some bugs, missing things or else. But any help testing it is appreciated.  
-There currently is no in-game guide book and this wiki is not complete so it is recommend to install a mod like [Just Enough Items](http://minecraft.curseforge.com/projects/just-enough-items-jei?gameCategorySlug=mc-mods&projectID=238222) to be able to see the recipes. 
-Please make sure to always use a more or less up-to-date version of Forge 1.9, since there is no recommend version of it yet.  
-Also please report any issues you face on the Minecraft Forum Thread  
+## Minecraft 1.11/1.10
+The version for Minecraft 1.11/1.10 is currently under active development.  
+This wiki might be out-of-date sometimes.
+But there is a in-game guide book (if you have [Guide-API](https://minecraft.curseforge.com/projects/guide-api) installed).
+It might also be helpful to install [Just Enough Items](http://minecraft.curseforge.com/projects/just-enough-items-jei) to be able to see the recipes. 
+
+Also please report any issues you face on the Minecraft Forum [Thread](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2756555-vampirism-become-a-vampire-release-for-mc-1-10-and) or on [Github](https://github.com/TeamLapen/Vampirism/issues).
 
 ### Links
 ##### [Getting Started](https://github.com/TeamLapen/Vampirism/wiki/Getting-Started)
@@ -153,7 +154,7 @@ Also please report any issues you face on the Minecraft Forum Thread
 
 
 ## Minecraft 1.7.10
-The version for Minecraft 1.7.10 won't be actively developed, but bug-fixes or support will be provided.
+The version for Minecraft 1.7.10 is not actively developed nor supported anymore.
 #### Links
 
 ##### [Getting Started](https://github.com/TeamLapen/Vampirism/wiki/[1.7.10]-Getting-Started)
