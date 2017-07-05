@@ -7,7 +7,10 @@ _If you want to adjust the amount of blood a creature gives, follow these instru
 1. Go to your .minecraft/config/vampirism directory  
 2. Create a vampirism_blood_values.txt file  
 3. Set a blood value by adding a line "<entity_name>=<value>"  
+
 To find out an entity's name, spawn one and use the "/vampirism-test entity" command near to it. One or more names should pop up, choose the one that sounds right.    
+
+You also can change the blood value of all creatures at once by changing `minecraft:multiplier=10` to something else (must be an integer). All blood values are multiplied by this divided by 10. 
 
 These values will overwrite any default values.
 The resulting file should look similar to [here](https://github.com/TeamLapen/Vampirism/blob/aec60d2086c88093f7cf854e0327e98295994201/src/main/resources/blood_values/default_blood_values.txt).  
