@@ -1,4 +1,4 @@
-#WIP
+# WIP
 ## Structures
 Vampirism generates several structures in the overworld (or rather will generate at the time of writing this).
 You can submit your own structures to Vampirism if you want.
@@ -15,11 +15,13 @@ You can submit your own structures to Vampirism if you want.
 ### General procedure
 - Recommend: Use a flat world (e.g. with redstone ready preset) to have a clean building ground
 - Build structure
-- Capture it using Vanilla's structure blocks ("/give <username> minecraft:structure_block")
+- Capture it using Vanilla's [structure blocks](https://minecraft.gamepedia.com/Structure_Block) ("/give <username> minecraft:structure_block")
+```
 1. Place a block in corner mode with the structure name set in one of the top corners
 2. Place a structure block in save mode with the structure name set in the diagonal opposite bottom corner 
 3. Use "detect blocks" button to see if everything is captured (also make sure only the minimal required area is covered)
 4. Click the "SAVE" button
+```
 - Create at one or two screenshots showcasing your structures
 - Locate the structure file in your world/save directory in the "structures" subfolder. It should be a .nbt file.
 - Upload the file and the screenshots here.
@@ -37,7 +39,15 @@ To allow Vampirism to integrate the structure better in the surroundings there a
 It is very recommended to use them.
 - Bedrock: Will be replaced by the terrains filler block (for Plains this is dirt, for Extreme Hills it is stone, ...)
 - Mycelium: Will be replaced by the terrains surface block (for Plains this is grass, for Desert this is sand, ...)
-- Sponge: Unlike any other block (**including**including the Air blocks of the structure) this will not replace a terrain block. Use this for corners/areas which can stay as they are (generated terrain)
+- Sponge: Unlike any other block (**including** the Air blocks of the structure) this will not replace a terrain block. Use this for corners/areas which can stay as they are (generated terrain)
 
 To make this more clear, take a look at these images:
+###### Template
+![Template](https://picload.org/image/drdppigr/2017-11-06_20.45.14.png)
+###### Generated 1
+![Generated 1](https://picload.org/image/drdppcwi/2017-11-06_20.42.33.png)
+###### Generated 2
+![Generated 2](https://picload.org/image/drdppcww/2017-11-06_20.44.45.png)
+###### Generated 3
+![Generated 3](https://picload.org/image/drdppcwl/2017-11-06_20.41.16.png)
 
