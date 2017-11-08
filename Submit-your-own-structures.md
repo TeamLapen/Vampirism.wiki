@@ -24,7 +24,7 @@ You can submit your own structures to Vampirism if you want.
 ```
 - Create at one or two screenshots showcasing your structures
 - Locate the structure file in your world/save directory in the "structures" subfolder. It should be a .nbt file.
-- Upload the file and the screenshots here.
+- Upload the file and the screenshots [here](https://maxanier.de/projects/vampirism/submit_structure.php).
 - Comment on [this issue](https://github.com/TeamLapen/Vampirism/issues/236) (or PM maxanier on Twitter or mail to vampirism@maxgb.de) mentioning the id you received when uploading, also include one screenshot again if possible.
 - Done
 
