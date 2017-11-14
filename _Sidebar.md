@@ -1,12 +1,13 @@
 * [Home](https://github.com/TeamLapen/Vampirism/wiki)
-* **Minecraft 1.10/1.9**
+* **Minecraft 1.12-1.9**
    * [Getting Started](https://github.com/TeamLapen/Vampirism/wiki/Getting-Started)
    * [Configuration](https://github.com/TeamLapen/Vampirism/wiki/Configuration)
    * [Troubleshooting](https://github.com/TeamLapen/Vampirism/wiki/Troubleshooting)
    * [Biteable Creatures](https://github.com/TeamLapen/Vampirism/wiki/Biteable-Creatures)
+   * [Structures](https://github.com/TeamLapen/Vampirism/wiki/Structures)
+   * [Multiplayer](https://github.com/TeamLapen/Vampirism/wiki/Multiplayer)
    * [Commands and Cheats](https://github.com/TeamLapen/Vampirism/wiki/Commands-and-Cheats)
    * [API](https://github.com/TeamLapen/Vampirism/wiki/API)
-   * [TODO](https://github.com/TeamLapen/Vampirism/wiki/TODO)
    * _Gameplay_
       * [Vampire Player](https://github.com/TeamLapen/Vampirism/wiki/Vampire-Player)
       * [Vampire Player Leveling](https://github.com/TeamLapen/Vampirism/wiki/Leveling-as-a-Vampire-Player)
