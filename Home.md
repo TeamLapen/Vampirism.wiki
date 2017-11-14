@@ -148,7 +148,7 @@ Also please report any issues you face on the Minecraft Forum [Thread](http://ww
 
 ##### [Biteable Creatures](https://github.com/TeamLapen/Vampirism/wiki/Biteable-Creatures)
 
-##### [Download](http://minecraft.curseforge.com/projects/vampirism-become-a-vampire/files?filter-game-version=1738749986%3A552&filter-status=1)   
+##### [Download](https://minecraft.curseforge.com/projects/vampirism-become-a-vampire/files)   
 
 ##### [Commands and Cheats](https://github.com/TeamLapen/Vampirism/wiki/Commands-and-Cheats)
 
