@@ -18,10 +18,7 @@ The resulting file should look similar to [here](https://github.com/TeamLapen/Va
 If you have added values for a larger count of modded mobs, please send them to us so we can add them as defaults.  
 
 #### Mod authors
-If you want to add blood values for your creatures, you can either use the [API](https://github.com/TeamLapen/Vampirism/wiki/API) or (starting with Vampirism 1.4) send a Inter-Mod-Communication-Message via Forge:
-
-Use `FMLInterModComms#sendMessage(String, String, NBTTagCompound)` during pre-init or init to send a IMCMessage.  
-Set `blood-value` as key and send a `NBTTagCompound` containing a String `id` with the entity id (yourmodid:entity) and a Integer `value` containing the blood value.
+If you want to add blood values for your creatures, you can either use the [API](https://github.com/TeamLapen/Vampirism/wiki/API) or (starting with Vampirism 1.4) send a [Inter-Mod-Communication-Message](https://github.com/TeamLapen/Vampirism/wiki/Inter-Mod-Communication-Messages#blood-values) via Forge:
 
 ## Adding a new convertible creature
 _If you want a certain creature to be convertible to a vampire version, follow these instructions._
