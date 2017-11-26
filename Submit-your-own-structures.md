@@ -1,6 +1,5 @@
-# WIP
 ## Structures
-Vampirism generates several structures in the overworld (or rather will generate at the time of writing this).
+Vampirism (will) generates several structures in the overworld (or rather will generate at the time of writing this).  
 You can submit your own structures to Vampirism if you want.
 
 ### Before we start
