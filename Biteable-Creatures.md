@@ -3,6 +3,7 @@ In Vampirism you can bite several creatures to get blood.
 Sometimes they even become vampires and act different.  
 
 ## Adjusting the values / Adding new biteable creatures 
+#### Users and mod pack creator
 _If you want to adjust the amount of blood a creature gives, follow these instructions_
 1. Go to your .minecraft/config/vampirism directory  
 2. Create a vampirism_blood_values.txt file  
@@ -15,7 +16,12 @@ You also can change the blood value of all creatures at once by changing `minecr
 These values will overwrite any default values.
 The resulting file should look similar to [here](https://github.com/TeamLapen/Vampirism/blob/aec60d2086c88093f7cf854e0327e98295994201/src/main/resources/blood_values/default_blood_values.txt).  
 If you have added values for a larger count of modded mobs, please send them to us so we can add them as defaults.  
-If you are a mod author consider adding values for your modded creatures using the [API](https://github.com/TeamLapen/Vampirism/wiki/API).
+
+#### Mod authors
+If you want to add blood values for your creatures, you can either use the [API](https://github.com/TeamLapen/Vampirism/wiki/API) or send a Inter-Mod-Communication-Message via Forge:
+
+Use `FMLInterModComms#sendMessage(String, String, NBTTagCompound)` during pre-init or init to send a IMCMessage.  
+Set `blood-value` as key and send a `NBTTagCompound` containing a String `id` with the entity id (yourmodid:entity) and a Integer `value` containing the blood value.
 
 ## Adding a new convertible creature
 _If you want a certain creature to be convertible to a vampire version, follow these instructions._
