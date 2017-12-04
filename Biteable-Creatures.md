@@ -2,7 +2,16 @@
 In Vampirism you can bite several creatures to get blood.  
 Sometimes they even become vampires and act different.  
 
-## Adjusting the values / Adding new biteable creatures 
+## Dynamically calculated values
+Starting with Vampirism 1.4 values for unknown animals (`instanceof EntityAnimal`) are dynamically calculated during runtime.  
+Thereby creatures from most other mods should be biteable.  
+The values are calculated based on the entities (collision box) size. However, there is a minimum size requirement for making a creature biteable. Also the values are capped at a certain values and set lower slightly than the hardcoded values to avoid exploits.  
+
+Value are indirectly synced between server and client and also stored with the entity itself (so changed values only affect newly spawned creatures).
+
+Dynamically calculated values are saved to and loaded from (`world/vampirism/dynamic-blood-values.txt`).
+
+## Adjusting the values / Adding new biteable creatures / Preventing dynamic calculation
 #### Users and mod pack creator
 _If you want to adjust the amount of blood a creature gives, follow these instructions_
 1. Go to your .minecraft/config/vampirism directory  
@@ -13,9 +22,11 @@ To find out an entity's name, spawn one and use the "/vampirism-test entity" com
 
 You also can change the blood value of all creatures at once by changing `minecraft:multiplier=10` to something else (must be an integer). All blood values are multiplied by this divided by 10. 
 
-These values will overwrite any default values.
+These values will overwrite any default values or dynamically calculated values.
 The resulting file should look similar to [here](https://github.com/TeamLapen/Vampirism/blob/aec60d2086c88093f7cf854e0327e98295994201/src/main/resources/blood_values/default_blood_values.txt).  
 If you have added values for a larger count of modded mobs, please send them to us so we can add them as defaults.  
+
+To prevent a creature from having a dynamic value assigned set it's blood value to 0 here.
 
 #### Mod authors
 If you want to add blood values for your creatures, you can either use the [API](https://github.com/TeamLapen/Vampirism/wiki/API) or (starting with Vampirism 1.4) send a [Inter-Mod-Communication-Message](https://github.com/TeamLapen/Vampirism/wiki/Inter-Mod-Communication-Messages#blood-values) via Forge:
