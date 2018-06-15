@@ -1,8 +1,8 @@
 # Troubleshooting
 ***
 
-## No vampires are spawning
-### Custom Mob Spawner / Mo's creatures
+### No vampires are spawning
+#### Custom Mob Spawner / Mo's creatures
 Custom Mob Spawner replaces the vanilla spawning algorithm and does not properly handle Vampirism's creatures.
 
 As a workaround:
