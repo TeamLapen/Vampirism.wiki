@@ -1,5 +1,14 @@
-#Troubleshooting
+# Troubleshooting
 ***
+
+## No vampires are spawning
+### Custom Mob Spawner / Mo's creatures
+Custom Mob Spawner replaces the vanilla spawning algorithm and does not properly handle Vampirism's creatures.
+
+As a workaround:
+Go to your config directory and look for the CustomSpawner directory. In there you should find a overworld folder with a Creatures subfolder. Edit the DE.cfg file and look for vampire and vampire baron. Change canSpawn to true and the type to MONSTER.
+With that I was able to see some vampires spawn. However, I do not know if this is reset on certain occasions.
+
 ## If your game crashes or does not start, we do NEED a crashreport
 _Without a log file or at at least a extensive description of your problem, we can do absolutely nothing to help you._  
 _So please follow the following steps (If you have questions about the steps themselves, feel free to ask):_
