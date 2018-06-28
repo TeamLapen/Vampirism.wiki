@@ -9,6 +9,9 @@ As a workaround:
 Go to your config directory and look for the CustomSpawner directory. In there you should find a overworld folder with a Creatures subfolder. Edit the DE.cfg file and look for vampire and vampire baron. Change canSpawn to true and the type to MONSTER.
 With that I was able to see some vampires spawn. However, I do not know if this is reset on certain occasions.
 
+### Thaumcraft - Can't get Examine Fire closely research
+As a workaround you can go to your config directory (or use the GUI Main Menu -> Mods -> Vampirsm -> Config -> Balance) and open the Balance - vampire_player.cfg (Vampire Player General) and change fire_vulnerability_type to 0 and fire_vulnerability_max_mod to 1. Thereby the increased fire vulnerability added by Vampirism is deactivated.
+
 ## If your game crashes or does not start, we do NEED a crashreport
 _Without a log file or at at least a extensive description of your problem, we can do absolutely nothing to help you._  
 _So please follow the following steps (If you have questions about the steps themselves, feel free to ask):_
