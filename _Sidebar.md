@@ -2,6 +2,7 @@
 * **Minecraft 1.12-1.9**
    * [Getting Started](https://github.com/TeamLapen/Vampirism/wiki/Getting-Started)
    * [Configuration](https://github.com/TeamLapen/Vampirism/wiki/Configuration)
+   * [Mod Integration](https://github.com/TeamLapen/Vampirism/wiki/Mod-Integrations)
    * [Troubleshooting](https://github.com/TeamLapen/Vampirism/wiki/Troubleshooting)
    * [Biteable Creatures](https://github.com/TeamLapen/Vampirism/wiki/Biteable-Creatures)
    * [Structures](https://github.com/TeamLapen/Vampirism/wiki/Structures)
