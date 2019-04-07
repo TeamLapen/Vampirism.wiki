@@ -16,7 +16,7 @@ Dynamically calculated values are saved to and loaded from (`world/vampirism/dyn
 _If you want to adjust the amount of blood a creature gives, follow these instructions_
 1. Go to your .minecraft/config/vampirism directory  
 2. Create a vampirism_blood_values.txt file  
-3. Set a blood value by adding a line "<entity_name>=<value>"  (e.g > minecraft:cow=5)
+3. Set a blood value by adding a line "<entity_name>=<value>"  (e.g `minecraft:cow=5`)
 
 To find out an entity's name, spawn one and use the "/vampirism-test entity" command near to it. One or more names should pop up, choose the one that sounds right.    
 
