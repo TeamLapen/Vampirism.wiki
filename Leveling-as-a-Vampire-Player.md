@@ -32,7 +32,4 @@ One pillar has to be filled with one an the same material and can have a maximum
 | 13    | 72        | 2 Purity(4) | 0           |
 | 14    | 92        | 2 Purity(5) | 0           |
 
-Structure Explanation by Witchcrafter1: [here](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/wip-mods/2364443-vampirism-become-a-vampire-alpha-for-mc-1-10-and-1?comment=1295)
-
-![Example Structure](https://picload.org/image/rgrlicoc/2016-04-15_19.25.06.png)  
-_Example Structure_
+Explanation video: https://youtu.be/5piqnfGvFeE
