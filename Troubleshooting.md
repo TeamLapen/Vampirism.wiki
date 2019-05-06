@@ -16,10 +16,11 @@ As a workaround you can go to your config directory (or use the GUI Main Menu ->
 _Without a log file or at at least a extensive description of your problem, we can do absolutely nothing to help you._  
 _So please follow the following steps (If you have questions about the steps themselves, feel free to ask):_
 
-1. Find the Minecraft crash report file. If you use the standard Minecraft launcher, the folder can be found [her](https://minecraft.gamepedia.com/.minecraft). The interesting file is inside the _crash-reports_, choose the latest file. If you use another launcher, it might have a function to easily upload or locate log files.
+1. Find the Minecraft crash report file. If you use the standard Minecraft launcher, the folder can be found [here](https://minecraft.gamepedia.com/.minecraft). The interesting file is inside the _crash-reports_, choose the latest file. If you use another launcher, it might have a function to easily upload or locate log files.
 2. Make a post in the Minecraft Forum thread, describe the problem and include the log either within a spoiler or as a [Paste](http://paste.ee) of it. If you know what you are doing, you can also create an issue on Github. 
 
-_Example of a good crash report [here](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/wip-mods/2364443-vampirism-become-a-vampire?comment=277)_
+There is a helpful guide [here](https://hypixel.net/threads/guide-how-to-post-a-crash-report.577718/)
+
 
 Besides that there are two things which can make stuff easier for you or us:  
 1. [MultiMc](http://multimc.org/) is a very useful launcher/mod manager, which allows you to upload your log files with one click.  
