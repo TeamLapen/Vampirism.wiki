@@ -178,4 +178,4 @@ If you want to help there are a few things you can do:
 * Create convertible textures. Take a look [here](https://github.com/TeamLapen/Vampirism/wiki/Biteable-Creatures#adding-a-new-convertible-creature)
 * Help coding. If you have some experience with Minecraft modding and want to help, contact maxanier.
 
-### Created by maxanier, Mistadon and wildbill22
+### Created by maxanier, Cheaterpaul, Mistadon and wildbill22
