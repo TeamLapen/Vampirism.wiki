@@ -33,3 +33,6 @@ One pillar has to be filled with one an the same material and can have a maximum
 | 14    | 54        | 2 Purity(5) | 0           |
 
 Explanation video: https://youtu.be/5piqnfGvFeE
+
+## Level 15
+https://github.com/TeamLapen/Vampirism/wiki/Level-15
