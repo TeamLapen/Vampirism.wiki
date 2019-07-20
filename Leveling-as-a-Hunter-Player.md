@@ -30,3 +30,6 @@ To level up further you have to do some research first. Craft yourself a "Hunter
 
 #### Training
 With the "intel" you got visit a Hunter Trainer. He will be able to train you for the next level, but you will have to pay him a fee for that. Just open his GUI and take a look.  
+
+## Level 15
+https://github.com/TeamLapen/Vampirism/wiki/Level-15
