@@ -9,7 +9,7 @@ To become a vampire you have to be bitten by a vampire. So either let them hit y
 In case you don't want to become one, you can always cancel the effect with a milk bucket.  
 **Alternatively** you can right-click with vampire fangs in you hand to inject some blood into you and get the same effect as above.  
 
-Once you become a Vampire, one of your main sources of blood (at least the best source) are villagers and you should find plenty of those. Watch out though, Vampire Hunter will not attack you and try to protect the villagers.  
+Once you become a Vampire, one of your main sources of blood (at least the best source) are villagers and you should find plenty of those. Watch out though, Vampire Hunter will now attack you and try to protect the villagers.  
 You will already notice that you do not feel very good in the sun, but the sunlight won't hurt such a weak vampire as you are at this point.  
 
 As a Vampire, you need to watch how much blood you have. Suck blood by pressing 'V' (Check the key bindings) from villagers and some animals to get more blood. Extra blood will be stored in Glas Bottles/Blood Bottles on your hotbar. 
