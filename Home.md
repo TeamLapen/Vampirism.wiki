@@ -131,8 +131,8 @@ See the Minecraft forum for more complete description: [Here](http://www.minecra
 <img src="https://image.ibb.co/nepxqL/vampirism-title2.png" width="1000">
 
 
-## Minecraft 1.12 (1.9+)
-The version for Minecraft 1.12 is currently under active development.  
+## Minecraft 1.15 (and 1.9, 1.10, 1.12, 1.14)
+The version for Minecraft 1.15 is currently under active development.  
 This wiki might be out-of-date sometimes.
 But there is a in-game guide book (if you have [Guide-API](https://minecraft.curseforge.com/projects/guide-api) installed).
 It might also be helpful to install [Just Enough Items](http://minecraft.curseforge.com/projects/just-enough-items-jei) to be able to see the recipes. 
@@ -154,7 +154,7 @@ Also please report any issues you face on the Minecraft Forum [Thread](http://ww
 
 
 ## Legacy Minecraft 1.7.10
-The version for Minecraft 1.7.10 is not actively developed nor supported anymore.
+The version for Minecraft 1.7.10 is neither actively developed nor supported anymore.
 #### Links
 
 ##### [Getting Started](https://github.com/TeamLapen/Vampirism/wiki/[1.7.10]-Getting-Started)
