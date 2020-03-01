@@ -4,7 +4,7 @@ Sometimes they even become vampires and act different.
 The blood grinder can be used to extract blood out of some items.
 
 ## Dynamically calculated entity values
-Starting with Vampirism 1.4 values for unknown animals (`instanceof EntityAnimal`) are dynamically calculated during runtime.  
+Starting with Vampirism 1.4 values for unknown animals (`instanceof AnimalEntity`) are dynamically calculated during runtime.  
 Thereby creatures from most other mods should be biteable.  
 The values are calculated based on the entities (collision box) size. However, there is a minimum size requirement for making a creature biteable. Also the values are capped at a certain values and set lower slightly than the hardcoded values to avoid exploits.  
 
@@ -14,7 +14,20 @@ Dynamically calculated values are saved to and loaded from (`world/vampirism/dyn
 
 ## Adjusting the values / Adding new biteable creatures / Preventing dynamic calculation
 ### 1.14
-Starting with 1.14 blood values are specified in data packs.
+Starting with 1.14 blood values are specified within data packs.
+There are tree types of blood values to add/modify:
+1. Entity blood values (blood values for biting)
+2. Item blood values (blood values for the grinder)
+3. Fluid blood values (fluid conversion to blood)
+
+(**adding** fluid values only effects if another mod supports fluid extraction into the Blood Sieve)
+
+The pattern of the config file inside the datapack is "data/**_modid_**/vampirism_blood_values/**_type_**/**_modid_**.txt".
+Replace **_modid_** with the desired ModId and **_type_** with either "entities", "items" or "fluids".
+
+If the modid of the filename is not loaded as Mod the values will get ignored even if the items/entities exists, so make sure you use "minecraft"/"vampirism" if you want to override the default values.
+
+Take a look at the [default values](https://github.com/TeamLapen/Vampirism/tree/1.14/src/main/resources/data/vampirism/vampirism_blood_values)
 ### 1.12
 #### Users and mod pack creator
 _If you want to adjust the amount of blood a creature gives, follow these instructions_
