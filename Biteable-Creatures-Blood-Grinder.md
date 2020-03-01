@@ -1,8 +1,9 @@
-# Biteable Creatures
+# Biteable Creatures and Blood Grinder
 In Vampirism you can bite several creatures to get blood.  
-Sometimes they even become vampires and act different.  
+Sometimes they even become vampires and act different.
+The blood grinder can be used to extract blood out of some items.
 
-## Dynamically calculated values
+## Dynamically calculated entity values
 Starting with Vampirism 1.4 values for unknown animals (`instanceof EntityAnimal`) are dynamically calculated during runtime.  
 Thereby creatures from most other mods should be biteable.  
 The values are calculated based on the entities (collision box) size. However, there is a minimum size requirement for making a creature biteable. Also the values are capped at a certain values and set lower slightly than the hardcoded values to avoid exploits.  
@@ -12,6 +13,9 @@ Value are indirectly synced between server and client and also stored with the e
 Dynamically calculated values are saved to and loaded from (`world/vampirism/dynamic-blood-values.txt`).
 
 ## Adjusting the values / Adding new biteable creatures / Preventing dynamic calculation
+### 1.14
+Starting with 1.14 blood values are specified in data packs.
+### 1.12
 #### Users and mod pack creator
 _If you want to adjust the amount of blood a creature gives, follow these instructions_
 1. Go to your .minecraft/config/vampirism directory  
