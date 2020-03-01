@@ -45,6 +45,7 @@ If you have added values for a larger count of modded mobs, please send them to 
 
 To prevent a creature from having a dynamic value assigned set it's blood value to 0 here.
 
+Blood grinder values can be modified as well, just create the file "vampirism_blood_values_grinder.txt" and insert an item id instead of an entity id like above.
 #### Mod authors
 If you want to add blood values for your creatures, you can either use the [API](https://github.com/TeamLapen/Vampirism/wiki/API) or (starting with Vampirism 1.4) send a [Inter-Mod-Communication-Message](https://github.com/TeamLapen/Vampirism/wiki/Inter-Mod-Communication-Messages#blood-values) via Forge:
 
