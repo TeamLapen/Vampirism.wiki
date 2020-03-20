@@ -22,7 +22,7 @@ One pillar has to be filled with one an the same material and can have a maximum
 | For Level | Structure | [Pure Blood](https://github.com/TeamLapen/Vampirism/wiki/[1.7.10]-Items-and-Blocks#pure-blood)  | [Human Heart](https://github.com/TeamLapen/Vampirism/wiki/[1.7.10]-Items-and-Blocks#human-heart) |
 |-------|-----------|-------------|-------------|
 | 5     | 8         | 0           | 5           |
-| 6     | 17        | 1 Purity(1) | 0           |
+| 6     | 17        | 1 Purity(1) | 5           |
 | 7     | 17        | 1 Purity(1) | 5           |
 | 8     | 26        | 1 Purity(2) | 0           |
 | 9     | 26        | 1 Purity(2) | 5           |
