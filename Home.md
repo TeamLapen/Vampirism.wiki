@@ -146,7 +146,7 @@ Also please report any issues you face on the Minecraft Forum [Thread](http://ww
 
 ##### [Troubleshooting](https://github.com/TeamLapen/Vampirism/wiki/Troubleshooting)
 
-##### [Biteable Creatures](https://github.com/TeamLapen/Vampirism/wiki/Biteable-Creatures)
+##### [Biteable Creatures and Blood Grinder](https://github.com/TeamLapen/Vampirism/wiki/Biteable-Creatures-Blood-Grinder)
 
 ##### [Download](https://minecraft.curseforge.com/projects/vampirism-become-a-vampire/files)   
 
