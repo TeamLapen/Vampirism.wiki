@@ -24,4 +24,5 @@ So far wee did not get any complaints about this behavior.
 
 ### Related issues
 Issues from before the "smart" IMob conversion:
-
+https://github.com/TeamLapen/Vampirism/issues/199
+https://github.com/TeamLapen/Vampirism/issues/190
