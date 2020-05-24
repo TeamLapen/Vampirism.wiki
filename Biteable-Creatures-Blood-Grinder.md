@@ -31,11 +31,11 @@ Take a look at the [default values](https://github.com/TeamLapen/Vampirism/tree/
 ### 1.12
 #### Users and mod pack creator
 _If you want to adjust the amount of blood a creature gives, follow these instructions_
-1. Go to your .minecraft/config/vampirism directory  
-2. Create a vampirism_blood_values.txt file  
-3. Set a blood value by adding a line "entity_name=value"  (e.g `minecraft:cow=5`)
+1. Go to your `.minecraft/config/vampirism` directory  
+2. Create a `vampirism_blood_values.txt` file  (or `vampirism_blood_values_grinder.txt` for the grinder)
+3. Set a blood value by adding a line `entity_id=value`, e.g `minecraft:cow=5` (or 'item_id=value' e.g. 'minecraft:beef=4' for the grinder)
 
-To find out an entity's name, spawn one and use the "/vampirism-test entity" command near to it. One or more names should pop up, choose the one that sounds right.    
+To find out an entity's id, spawn one and use the "/vampirism-test entity" command near to it. One or more names should pop up, choose the one that sounds right.    
 
 You also can change the blood value of all creatures (including modded) at once by changing `minecraft:multiplier=10` to something else (must be an integer). All blood values are multiplied by this divided by 10. This does not affect dynamically calculated ones. 
 
