@@ -23,14 +23,14 @@ One pillar has to be filled with one an the same material and can have a maximum
 |-------|-----------|-------------|-------------|
 | 5     | 8         | 0           | 5           |
 | 6     | 17        | 1 Purity(1) | 5           |
-| 7     | 17        | 1 Purity(1) | 5           |
-| 8     | 26        | 1 Purity(2) | 0           |
-| 9     | 26        | 1 Purity(2) | 5           |
-| 10    | 35        | 1 Purity(3) | 5           |
-| 11    | 35        | 1 Purity(3) | 10          |
-| 12    | 44        | 1 Purity(4) | 10          |
-| 13    | 44        | 2 Purity(4) | 0           |
-| 14    | 54        | 2 Purity(5) | 0           |
+| 7     | 17        | 1 Purity(1) | 10          |
+| 8     | 26        | 1 Purity(2) | 10          |
+| 9     | 26        | 1 Purity(2) | 10          |
+| 10    | 35        | 1 Purity(3) | 15          |
+| 11    | 35        | 1 Purity(3) | 15          |
+| 12    | 44        | 1 Purity(4) | 20          |
+| 13    | 44        | 2 Purity(4) | 20          |
+| 14    | 54        | 2 Purity(5) | 25          |
 
 Explanation video: https://youtu.be/1pJsJVlk0cw
 
