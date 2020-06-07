@@ -1,6 +1,9 @@
 ## Multiplayer
 This mod should play well on multiplayer servers. Players can choose to join the vampire faction or the the hunter faction or even mostly ignore this mod if they want.
 
+### Permissions
+Certain actions can be controlled via permission. See [Permissions](https://github.com/TeamLapen/Vampirism/wiki/Permissions).
+
 ### PVP
 You can disable PVP within factions, so only players from different factions can hurt each other and the war between vampires and humans can take place organized.
 
