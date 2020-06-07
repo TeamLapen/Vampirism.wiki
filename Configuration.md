@@ -1,28 +1,42 @@
 # Configuration
 ***
+# 1.12 or older
+See [here](https://github.com/TeamLapen/Vampirism/wiki/Configuration---1.12).
+# 1.14 and newer
 Vampirism has a lot of configuration and balance options.  
-You can change them by either editing the files in your .minecraft/config/vampirism folder manually  
-or use the in-game menu to edit the main and the balance settings (Main Menu -> Mods -> Vampirism -> Config).  
 
-There are two types of options: General configuration and balance values.
+Since MC 1.14 the configuration is divided in general (`client` and `common`) and world specific (`server`).
+Vampirism's configuration is split across several files:
+- *vampirism-client.toml* (located in `.minecraft/config/`) for client specific options
+- *vampirism-common.toml* (located in `.minecraft/config/`) for common options
+- *vampirism-server.toml* (located in `<world-dir>/serverconfig/`) for gameplay options per world
+- *vampirism-balance.toml* (located in `<world-dir>/serverconfig/`) for fine-tuning of the balancing per world
 
-## General configuration - _vampirism.cfg_
-This file contains the main options. You can change id values, change some gameplay options or adjust the gui position.
-You can also disable some parts of the mod, but it is not guaranteed that everything works fine and is balanced then.
-There is also a "vampire_realism_mode" which changes quite a lot of balance options at one to make it more "realistic" out of a "vampire book/movie" point of view. For now it e.g. gives creatures a sanguinare effect before they are converted.
-#### Noticeable Examples
-_Sundamage Dimensions_  
-It is possible to specify if you receive sundamge in each individual dimension.  
-You can set a default for unspecified dimension (sundamage_default).  
-You can specify sundamage for a dimension by adding ":<1/0>" to sundamge_dims (e.g. "5:1" to enable sundamage in dim 5). Use one line/String for each dimension.  
-You can find out the dimension you are in game with "/vampirism currentDimension".   
-_Auto convert glas bottles_
-By default Vampirism automatically converts between blood bottles and glas bottles depending on what is needed right now.  
-If you do not want this or it causes problems with another mod, you can disable it.
+If you want to change the world specific options before creating a world, either to change world-generation or to change it for all created worlds, you can use the `defaultconfigs` folder.
+It is located in your `.minecraft` or server directory. Copy a server or balance config from an existing world to this folder and change the values as desired. It will be used for new worlds.
 
-## Balance - _balance/_
-In this folder you will find quite a few files with a lot of options. They allow you to balance Vampirism after your own wishes and should be pretty self-explaining.  
-In case you haven't changed anything, it is very recommend to use the "/resetBalance <category>" after updating Vampirism to a new version to apply changed default balance values.  
-You can either reset all files at once (Use "all") or specific ones.
+Even more detailed customization can be done via datapacks.
 
-https://github.com/TeamLapen/Vampirism/wiki/IMob-issue
+## Noticeable configuration options
+#### Mob type compatibility/IMob
+'entityIMob' in *server*  
+Change how Vampirism's mobs are seen by other mods. See https://github.com/TeamLapen/Vampirism/wiki/IMob-issue
+#### Sundamage dimension configuration
+The way how sundamage is handled in the vanilla overworld dimensions as well as additional modded ones can be configured.  
+`sundamageUnknownDimension` in *server*  
+Specify whether players should be able to receive sundamage in other (unspecified) dimensions.   
+`sundamageDimensionsPositiveOverride` in *server*  
+Add dimension ids to this list to make sure sundamage can be dealt in them.  
+`sundamageDimensionsNegativeOverride` in *server*  
+Add dimension ids to this list to make sure no sundamage can be dealt in them.  
+  
+To find out the id of the current dimension use `/vampirism currentDimensions`.
+#### Sundamage biome configuration
+By default sundamage is dealt in all biomes except for the Vampire Forest. Additional biomes can be added to  
+`sundamageDisabledBiomes` in *server*
+
+To find out the id of the current biome use the F3 debug overlay.
+
+#### GUI overlay render location
+The position of the level indicator as well as the skill button can be changed in the client specific configuration.
+
