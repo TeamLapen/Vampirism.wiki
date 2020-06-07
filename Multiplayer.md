@@ -9,7 +9,9 @@ Most hostile creatures appear in different levels.
 The strength of a spawned creature is affected by the level of nearby players. Around strong vampire players, strong hunters will spawn, but around normal humans (not hunter/not vampire) only weak vampires will appear.
 
 ### Commands
-When using command blocks or similar for things you can use the included [entity selectors](https://github.com/TeamLapen/Vampirism/wiki/Commands-and-Cheats#entity-selectors-as-of-version-11) to filter between hunters/vampire, levels etc. in most commands.
+When using command blocks or similar for things you can use the included [entity selectors](https://github.com/TeamLapen/Vampirism/wiki/Commands-and-Cheats#entity-selectors-as-of-version-11) to filter between hunters/vampire, levels etc. in most commands.  
+There is also a scoreboard entry that can be used to find out the vampire/hunter/faction level of a player (`vampirism:vampire`, `vampirism:hunter` and `vampirism:faction`)
+
 ### Utility
 #### Sundamage
 For common places (e.g. spawn) you can place (cheat only) sunscreen beacons, so vampires can visit them during the day without taking sun damage.
