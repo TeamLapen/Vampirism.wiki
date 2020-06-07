@@ -15,7 +15,7 @@ Vampirism's configuration is split across several files:
 If you want to change the world specific options before creating a world, either to change world-generation or to change it for all created worlds, you can use the `defaultconfigs` folder.
 It is located in your `.minecraft` or server directory. Copy a server or balance config from an existing world to this folder and change the values as desired. It will be used for new worlds.
 
-Even more detailed customization can be done via datapacks.
+Even more detailed customization can be done via [datapacks](https://github.com/TeamLapen/Vampirism/wiki/Datapacks).
 
 ## Noticeable configuration options
 #### Mob type compatibility/IMob
