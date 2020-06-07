@@ -1,14 +1,30 @@
 # Commands and Cheats
 It is obviously not recommend to use these commands during regular gameplay, since they might destroy your experience. Therefore most of them can only be used as an OP or in creative-mode.
 But for creating videos or solving problems caused by a bug or testing the alpha versions the following commands might be helpful.   
-**There are more commands, but they are explained on the wiki pages where they are needed**  
+**There might be more commands, but they are explained on the wiki pages where they are needed**  
 
 ## /vampirism <subcommand>
 #### checkForVampireBiome
 Checks if there is a vampire biome somewhere in the world. Be careful with this since it will pause the server's game loop until it is finished.
 _Usage: /vampirism checkForVampireBiome_
-#### <level>
-Use _/vampirism level Vampire 10_ to become a vampire of level 10. or _/vampirism level Hunter 4_ to become a hunter level 4.
+#### level \<faction\> \<level\> \[\<player\>\]
+Use _/vampirism level vampirism:vampire 10_ to become a vampire of level 10, or _/vampirism level vampirism:hunter 4_ to become a hunter level 4. To become a human just use any faction and level 0.  
+You can optionally specify a player for this should be done.
+#### levelup \[\<player\>\]
+Increase the (faction) level of the player by one. Only works if the player is already part of a faction.
+#### glowingEye \<true/false\>
+Choose if your vampire eyes should be rendered glowing
+#### fang \<type\>
+Change your vampire fang type. Type has to be a number >=0.
+#### eye \<type\>
+Change your vampire eye type. Type has to be a number >=0.
+#### currentDimension
+Prints the dimension id of the current dimension. Useful if custom sundamage dimensions should be specified in the config
+#### bind-action \<slot\> \<action\>
+There are two keybindings that can be used to quickly activate actions.  
+You can bind a specific action to one of these keys with this command.  
+E.g. use _/vampirism bind-action 1 vampirism:bat_ to bind the bat action to the first key.
+Use autocomplete to see all available action ids.
 #### help
 Show all subcommands
 
