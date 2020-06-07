@@ -40,3 +40,6 @@ To find out the id of the current biome use the F3 debug overlay.
 #### GUI overlay render location
 The position of the level indicator as well as the skill button can be changed in the client specific configuration.
 
+## Permissions
+Using appropriate server mods/plugins certain actions can also be controlled with permissions.  
+See [Permissions](https://github.com/TeamLapen/Vampirism/wiki/Permissions)
