@@ -134,7 +134,7 @@ See the Minecraft forum for more complete description: [Here](http://www.minecra
 ## Minecraft 1.16 (and 1.9, 1.10, 1.12, 1.14, 1.15)
 The version for Minecraft 1.16 is currently under active development.  
 This wiki might be out-of-date sometimes.
-But there is a in-game guide book (if you have [Guide-API](https://minecraft.curseforge.com/projects/guide-api) installed).
+But there is a in-game guide book (if you have [Guide-API](https://www.curseforge.com/minecraft/mc-mods/guide-api)(1.12) or [Guide-API-VP](https://www.curseforge.com/minecraft/mc-mods/guide-api-village-and-pillage)(1.14+) installed).
 It might also be helpful to install [Just Enough Items](http://minecraft.curseforge.com/projects/just-enough-items-jei) to be able to see the recipes. 
 
 Also please report any issues you face on the Minecraft Forum [Thread](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2756555-vampirism-become-a-vampire-release-for-mc-1-10-and) or on [Github](https://github.com/TeamLapen/Vampirism/issues).
