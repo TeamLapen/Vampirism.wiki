@@ -1,5 +1,5 @@
 * [Home](https://github.com/TeamLapen/Vampirism/wiki)
-* **Minecraft 1.16-1.9**
+* **Minecraft 1.9-1.16**
    * [Getting Started](https://github.com/TeamLapen/Vampirism/wiki/Getting-Started)
    * [FAQ](https://github.com/TeamLapen/Vampirism/wiki/FAQ)
    * [Configuration](https://github.com/TeamLapen/Vampirism/wiki/Configuration)
