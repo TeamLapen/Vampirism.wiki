@@ -15,6 +15,7 @@
       * [Vampire Player Leveling](https://github.com/TeamLapen/Vampirism/wiki/Leveling-as-a-Vampire-Player)
       * [Hunter Player](https://github.com/TeamLapen/Vampirism/wiki/Hunter-Player)
       * [Hunter Player Leveling](https://github.com/TeamLapen/Vampirism/wiki/Leveling-as-a-Hunter-Player)
+      * [Vampire/Hunter Lord](https://github.com/TeamLapen/Vampirism/wiki/Vampire-Hunter-lord-and-minions)
       * [Skills](https://github.com/TeamLapen/Vampirism/wiki/Skills)
 * **Minecraft 1.7.10**
    * [Getting Started](https://github.com/TeamLapen/Vampirism/wiki/[1.7.10]-Getting-Started)
