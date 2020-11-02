@@ -3,7 +3,7 @@ It is obviously not recommend to use these commands during regular gameplay, sin
 But for creating videos or solving problems caused by a bug or testing the alpha versions the following commands might be helpful.   
 **There might be more commands, but they are explained on the wiki pages where they are needed**  
 
-## /vampirism <subcommand>
+## /vampirism \<subcommand\>
 #### checkForVampireBiome
 Checks if there is a vampire biome somewhere in the world. Be careful with this since it will pause the server's game loop until it is finished.
 _Usage: /vampirism checkForVampireBiome_
@@ -25,10 +25,20 @@ There are two keybindings that can be used to quickly activate actions.
 You can bind a specific action to one of these keys with this command.  
 E.g. use _/vampirism bind-action 1 vampirism:bat_ to bind the bat action to the first key.
 Use autocomplete to see all available action ids.
+#### config
+With this command you can change some config values without editing the file. Rerun the command to undo a blacklist. Available commands are the following:
+> ##### config bloodvalues entity
+> Entities can be blacklisted by looking at them while execute the command or searched for in the suggestions. Which means that vampire can no longer get blood from them. (Works for newly spawned entities)
+
+> ##### config sundamage blacklist
+> Dimensions and Biomes can be blacklisted for vampire sundamage.
+
+> ##### config sundamage enforce
+> Dimensions can be enforced to deliver sundamage to vampires.
 #### help
 Show all subcommands
 
-## /vampirism-test <subcommand>
+## /vampirism-test \<subcommand\>
 #### emptyBloodBar  
 Empties your blood bar  
 #### help
