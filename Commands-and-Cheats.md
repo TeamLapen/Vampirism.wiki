@@ -35,14 +35,10 @@ With this command you can change some config values without editing the file. Re
 
 > ##### config sundamage enforce
 > Dimensions can be enforced to deliver sundamage to vampires.
-#### help
-Show all subcommands
 
 ## /vampirism-test \<subcommand\>
 #### emptyBloodBar  
 Empties your blood bar  
-#### help
-Show all subcommands
 
 # Entity selectors (as of version 1.1)
 Vampirism adds a few custom entity selectors, which can be used together with the vanilla ones in commands ("@e[...]").
