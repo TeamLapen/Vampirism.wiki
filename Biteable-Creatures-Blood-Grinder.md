@@ -28,6 +28,8 @@ Replace **_modid_** with the desired ModId and **_type_** with either "entities"
 If the modid of the filename is not loaded as Mod the values will get ignored even if the items/entities exists, so make sure you use "minecraft"/"vampirism" if you want to override the default values.
 
 Take a look at the [default values](https://github.com/TeamLapen/Vampirism/tree/1.14/src/main/resources/data/vampirism/vampirism_blood_values)
+
+[Here](https://github.com/TeamLapen/VampirismDatapackExamples) you can find an example datapack
 ### 1.12
 #### Users and mod pack creator
 _If you want to adjust the amount of blood a creature gives, follow these instructions_
