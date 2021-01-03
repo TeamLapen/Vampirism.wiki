@@ -1,13 +1,13 @@
 # Vampire Player
 ***
-## Traits //TODO Rewrite
-* Player can have different Vampire levels //TODO at link
+## Traits
+* Player can have different Vampire levels
 * Speed, damage, jump height and health are increased depending on the level
 * The player's foodbar is replaced by a blood bar and the blood is consumed over time
 * Enough blood or blood shortage is treated similar to the food level effects
 * Players with level > 0 can suck blood from a mob, depending on the mob, the player gets blood added or deals damage to the other mob
 * Mobs that were bitten and gave blood are converted to a vampire version or die
-* Blood can be stored in [blood bottles](https://github.com/TeamLapen/Vampirism/wiki/Items-and-Blocks#blood-bottle) and be consumed later //TODO fix link
+* Blood can be stored in blood bottles and blood containers and be consumed later 
 * The skin is modified slightly if the player is a vampire 
 
 ## Appearance
@@ -15,7 +15,8 @@ As a vampire eyes and mouth will look different. You can use the command "/eye <
 
 ## Blood
 Your blood bar works very similar to the food bar except that you have to drink blood and not eat food to fill it.  
-If you have glas bottles or blood bottles in your hotbar when you suck blood from a creature, any blood that does not fit into the bar will be filled in those. You can drink that later.
+If you have glass bottles or blood bottles in your hotbar when you suck blood from a creature, any blood that does not fit into the bar will be filled in those. You can drink that later.
+[Advanced blood management tricks video](https://youtu.be/N2v0kDbD0fc)
 
 ## Sun Damage
 There are three types of impact of the sun: Nausea, weakness and damage.  
