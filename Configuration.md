@@ -5,6 +5,7 @@ See [here](https://github.com/TeamLapen/Vampirism/wiki/Configuration---1.12).
 # 1.14 and newer
 Vampirism has a lot of configuration and balance options.  
 
+## Configuration files
 Since MC 1.14 the configuration is divided in general (`client` and `common`) and world specific (`server`).
 Vampirism's configuration is split across several files:
 - *vampirism-client.toml* (located in `.minecraft/config/`) for client specific options
@@ -15,9 +16,12 @@ Vampirism's configuration is split across several files:
 If you want to change the world specific options before creating a world, either to change world-generation or to change it for all created worlds, you can use the `defaultconfigs` folder.
 It is located in your `.minecraft` or server directory. Copy a server or balance config from an existing world to this folder and change the values as desired. It will be used for new worlds.
 
+[Video](https://youtu.be/JyfdM_sv2WQ)
+
 Even more detailed customization can be done via [datapacks](https://github.com/TeamLapen/Vampirism/wiki/Datapacks).
 
-## Noticeable configuration options
+
+### Noticeable configuration options
 #### Mob type compatibility/IMob
 'entityIMob' in *server*  
 Change how Vampirism's mobs are seen by other mods. See https://github.com/TeamLapen/Vampirism/wiki/IMob-issue
@@ -39,6 +43,7 @@ To find out the id of the current biome use the F3 debug overlay.
 
 #### GUI overlay render location
 The position of the level indicator as well as the skill button can be changed in the client specific configuration.
+
 
 ## Permissions
 Using appropriate server mods/plugins certain actions can also be controlled with permissions.  
