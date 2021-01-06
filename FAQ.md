@@ -26,5 +26,5 @@ Vampire books can be found around the world (e.g. in mineshafts or vampire dunge
 1) Checkout this wiki
 2) Make sure you have [Guide-API](https://www.curseforge.com/minecraft/mc-mods/guide-api) (1.12) or [Guide-API-VP](https://www.curseforge.com/minecraft/mc-mods/guide-api-village-and-pillage/) (1.14+) 
 installed and read the guide book
-3) Have a look at https://pendragonii.github.io/site/how-to.html
+3) Have a look at https://dhe.estate/site/how-to.html
 4) Checkout our [Discord](https://discord.gg/wuamm4P)
