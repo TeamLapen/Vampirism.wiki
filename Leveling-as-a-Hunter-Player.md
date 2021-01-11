@@ -12,7 +12,10 @@ Level 3: 8 Vampire Blood
 Level 4: 12 Vampire Blood  
 
 ## To reach level 5+
-To level up further you have to do some research first. Craft yourself a "Hunter Table" and open it's GUI. By inspecting some special items you will get some intel/reseach about vampires which you can use to level up at a Vampire Hunter Trainer in a village. 
+To level up further you have to do some research first. Craft yourself a "Hunter Table" and open it's GUI. By inspecting some special items you will get some intel/reseach about vampires which you can use to level up at a Vampire Hunter Trainer in a village.  
+For higher tiers of hunter intel you will need to upgrade the hunter table by placing certain blocks adjacent to it.
+These blocks are: Weapon Table, Potion Table and Alchemical Cauldron.  
+For the highest tier you will need all three blocks placed adjacent to the hunter table.  
 
 #### Requirements
 | For Level | [Pure Blood](https://github.com/TeamLapen/Vampirism/wiki/[1.7.10]-Items-and-Blocks#pure-blood)  | [Vampire Fangs](https://github.com/TeamLapen/Vampirism/wiki/[1.7.10]-Items-and-Blocks#vampire-fangs) |
