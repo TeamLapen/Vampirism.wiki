@@ -36,3 +36,6 @@ With the "intel" you got visit a Hunter Trainer. He will be able to train you fo
 
 ## Level 15
 https://github.com/TeamLapen/Vampirism/wiki/Level-15
+
+## Tutorial video
+https://youtu.be/ht-GZyjwSTw
