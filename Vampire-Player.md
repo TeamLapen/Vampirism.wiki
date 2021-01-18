@@ -11,7 +11,14 @@
 * The skin is modified slightly if the player is a vampire 
 
 ## Appearance
-As a vampire eyes and mouth will look different. You can use the command "/eye <id>" to adjust the overlay to fit to your skin.  
+As a vampire, your eyes and mouth will look different. This is achieved by overlaying a texture over your skin.
+It can be customized in several ways:
+- Starting with Vampirism 1.7 there is a GUI accessible from the skills menu (bottom left). In that GUI you can select and preview different eye and fang types
+- You can use the command `/vampirism eye 3` and `/vampirism fang 1` (try different numbers)
+- You can completely disable this for all players (client side), by changing `vampirism-client.toml->client->render->vampireEyes` to `false` (see [here](https://github.com/TeamLapen/Vampirism/wiki/Configuration))
+
+You can use the command "/eye <id>" to adjust the overlay to fit to your skin.  
+
 
 ## Blood
 Your blood bar works very similar to the food bar except that you have to drink blood and not eat food to fill it.  
