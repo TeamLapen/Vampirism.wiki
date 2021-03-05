@@ -41,23 +41,28 @@ With this command you can change some config values without editing the file. Re
 Empties your blood bar  
 
 # Entity selectors (as of version 1.1)
-Vampirism adds a few custom entity selectors, which can be used together with the vanilla ones in commands ("@e[...]").
+Vampirism adds a few custom entity selectors, which can be used together with the vanilla ones in commands ("@e[...]").  
+**Note: Starting with 1.14 is necessary to use quotes `"` around anything containing `:`**  
+Example: `/kill @e["vampirism:faction"="vampirism:vampire"]`
 
 ### Faction - 'vampirism:faction'
 Select all entities that belong to a given faction. Can be inverted.  
-_Example: "/kill @e[vampirism:faction=vampire]"_  
+_Example: `/kill @e["vampirism:faction"="vampirism:vampire"]`_  
 Kills all vampire players and vampire mobs. 
-_Example 2: "/kill @e[vampirism:faction=!vampire]"_  
+_Example 2: `/kill @e["vampirism:faction"=!"vampirism:vampire"]`_  
 Kills all non vampire players and non vampire mobs.  
 
 ### Level - 'vampirism:level'
 Selects all players that are on the given level  
-_Example: "/kill @a[vampirism:level=5,vampirism:faction=vampire]"_  
-Kills all vampire players on level 5. 
+_Example: `/kill @a["vampirism:level"=5,"vampirism:faction"="vampirism:vampire"]`_  
+Kills all vampire players on level 5.   
+For a range of levels use `5..8`  
+_Example: `/kill @a["vampirism:level"=5..8,"vampirism:faction"="vampirism:vampire"]`_    
 
-### MinLevel/MaxLevel - 'vampirism:minLevel'/'vampirism:maxLevel'
+### MinLevel/MaxLevel - 'vampirism:minLevel'/'vampirism:maxLevel' 
+**Only 1.12**
 Selects all players that are at least on the given level/at max on the given level.  
-_Example: "/kill @e[vampirism:minLevel=7]"_  
+_Example: `/kill @e["vampirism:minLevel"=7]`_  
 Kills all players that are level 7 or higher (vampire and hunter)
 
 
