@@ -1,7 +1,12 @@
 # Skills
-When leveling up you will get some skill points which you can use to unlock some useful skills. Press 'P' (Check your key-bindings) to open the selection GUI.  
-![Vampire Skill Menu](https://picload.org/image/rgrlicoo/2016-04-15_19.22.06.png)  
-_Vampire Skills_
+When leveling up you will get some skill points which you can use to unlock some useful skills. This can be done in the Skill Menu.
+
+How to open the Skill menu:
+
+* **pre Vampirism 1.8:** press 'P' (Check your key-bindings)
+* **Vampirism 1.8+:** press 'P' (Check your key-bindings) to open the Vampirism menu and the press the Skill menu button
+ 
+### _Vampire Skills:_
 
 **Night Vision**: Provides permanent night vision to the Vampire, can be toggled with Keybind 
 > Default binding 'N', Entry "Switch Vision" in controls menu
