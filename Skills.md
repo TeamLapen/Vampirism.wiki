@@ -4,7 +4,7 @@ When leveling up you will get some skill points which you can use to unlock some
 How to open the Skill menu:
 
 * **pre Vampirism 1.8:** press 'P' (Check your key-bindings)
-* **Vampirism 1.8+:** press 'P' (Check your key-bindings) to open the Vampirism menu and the press the Skill menu button
+* **Vampirism 1.8+:** press 'P' (Check your key-bindings) to open the Vampirism menu and then press the Skill menu button
  
 ### _Vampire Skills:_
 
