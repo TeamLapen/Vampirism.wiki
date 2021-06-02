@@ -4,9 +4,6 @@ But for creating videos or solving problems caused by a bug or testing the alpha
 **There might be more commands, but they are explained on the wiki pages where they are needed**  
 
 ## /vampirism \<subcommand\>
-#### checkForVampireBiome
-Checks if there is a vampire biome somewhere in the world. Be careful with this since it will pause the server's game loop until it is finished.
-_Usage: /vampirism checkForVampireBiome_
 #### level \<faction\> \<level\> \[\<player\>\]
 Use _/vampirism level vampirism:vampire 10_ to become a vampire of level 10, or _/vampirism level vampirism:hunter 4_ to become a hunter level 4. To become a human just use any faction and level 0.  
 You can optionally specify a player for this should be done.
@@ -25,6 +22,8 @@ There are two keybindings that can be used to quickly activate actions.
 You can bind a specific action to one of these keys with this command.  
 E.g. use _/vampirism bind-action 1 vampirism:bat_ to bind the bat action to the first key.
 Use autocomplete to see all available action ids.
+#### bloodBar \<empty/fill> [players] or bloodbar set <amount> [players]
+Manipulates the bloodbar of given players or yourself.
 #### config
 With this command you can change some config values without editing the file. Rerun the command to undo a blacklist. Available commands are the following:
 > ##### config bloodvalues entity
@@ -35,6 +34,11 @@ With this command you can change some config values without editing the file. Re
 
 > ##### config sundamage enforce
 > Dimensions can be enforced to deliver sundamage to vampires.
+
+### Until Minecraft 1.16
+#### checkForVampireBiome
+Checks if there is a vampire biome somewhere in the world. Be careful with this since it will pause the server's game loop until it is finished.
+_Usage: /vampirism checkForVampireBiome_
 
 ## /vampirism-test \<subcommand\>
 #### emptyBloodBar  
