@@ -52,7 +52,7 @@ Manipulates the bloodbar of given players or yourself.
 >Unlock skills by command instead of the skill gui. If force is set skillpoint cap is ignored.
 >
 >#### `config`
-With this command you can change some config values without editing the file. Rerun the command to undo a blacklist. Available commands are the following:
+>With this command you can change some config values without editing the file. Rerun the command to undo a blacklist. Available commands are the following:
 >> ##### `bloodvalues entity`
 >> Entities can be blacklisted by looking at them while execute the command or searched for in the suggestions. Which means that vampire can no longer get blood from them. (Works for newly spawned entities)
 >>
