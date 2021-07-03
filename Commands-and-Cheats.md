@@ -3,7 +3,7 @@ It is obviously not recommend to use these commands during regular gameplay, sin
 But for creating videos or solving problems caused by a bug or testing the alpha versions the following commands might be helpful.   
 **There might be more commands, but they are explained on the wiki pages where they are needed**
 
-You can find all commands here https://github.com/TeamLapen/Vampirism/tree/master/src/main/java/de/teamlapen/vampirism/command
+_You can find the command implementation here https://github.com/TeamLapen/Vampirism/tree/master/src/main/java/de/teamlapen/vampirism/command_
 
 
 
