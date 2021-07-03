@@ -126,7 +126,7 @@ Welcome to the Vampirism wiki! This is a work in progress, so feel free to conta
 ## What is the Vampirism mod?
 ***
 This mod allows you to become a vampire in Minecraft.  
-See the Minecraft forum for more complete description: [Here](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2756555-vampirism-become-a-vampire-release-for-mc-1-10-and)    
+See the Curseforge page for a more complete description: [Here](https://www.curseforge.com/minecraft/mc-mods/vampirism-become-a-vampire). Or the older Minecraft Forum [Here](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2756555-vampirism-become-a-vampire-release-for-mc-1-10-and)
 
 <img src="https://image.ibb.co/nepxqL/vampirism-title2.png" width="1000">
 
@@ -137,7 +137,7 @@ This wiki might be out-of-date sometimes.
 But there is a in-game guide book (if you have [Guide-API](https://www.curseforge.com/minecraft/mc-mods/guide-api)(1.12) or [Guide-API-VP](https://www.curseforge.com/minecraft/mc-mods/guide-api-village-and-pillage)(1.14+) installed).
 It might also be helpful to install [Just Enough Items](http://minecraft.curseforge.com/projects/just-enough-items-jei) to be able to see the recipes. 
 
-Also please report any issues you face on the Minecraft Forum [Thread](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2756555-vampirism-become-a-vampire-release-for-mc-1-10-and) or on [Github](https://github.com/TeamLapen/Vampirism/issues).
+Also please report any issues you face on the [Curseforge](https://www.curseforge.com/minecraft/mc-mods/vampirism-become-a-vampire) page, our [Discord](https://discord.gg/wuamm4P) server or on [Github](https://github.com/TeamLapen/Vampirism/issues).
 
 ### Links
 ##### [Getting Started](https://github.com/TeamLapen/Vampirism/wiki/Getting-Started)
@@ -155,6 +155,8 @@ Also please report any issues you face on the Minecraft Forum [Thread](http://ww
 
 ## Legacy Minecraft 1.7.10
 The version for Minecraft 1.7.10 is neither actively developed nor supported anymore.
+<details><summary> Show links</summary>
+
 #### Links
 
 ##### [Getting Started](https://github.com/TeamLapen/Vampirism/wiki/[1.7.10]-Getting-Started)
@@ -171,9 +173,11 @@ The version for Minecraft 1.7.10 is neither actively developed nor supported any
 
 ##### [Commands and Cheats](https://github.com/TeamLapen/Vampirism/wiki/[1.7.10]-Commands-and-Cheats)
 
+</details>
+
 ## How you can help
 If you want to help there are a few things you can do:
-* Give feedback. We love to here your suggestions and your feedback. Just post them in the Forum Thread  
+* Give feedback. We love to here your suggestions and your feedback. Just post them in on Discord, Curseforge or Github 
 * Translate. You can translate Vampirism [here](https://crowdin.com/project/vampirism)
 * Create convertible textures. Take a look [here](https://github.com/TeamLapen/Vampirism/wiki/Biteable-Creatures#adding-a-new-convertible-creature)
 * Help coding. If you have some experience with Minecraft modding and want to help, contact maxanier.
