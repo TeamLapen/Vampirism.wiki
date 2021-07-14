@@ -4,7 +4,7 @@ Vampiric Creatures are vampire variants or normal creatures like cows, sheeps, p
 
 
 # Pictures
-
+![](https://i.ibb.co/r3ZqXcd/converted-pig.png)![](https://i.ibb.co/NY2j050/converted-horse.png)![](https://i.ibb.co/rpqJGjn/converted-cow.png)
 # Turning creatures
 Creatures can be turned by either a vampire player or other vampire entities. While player can bite the creatures and suck their blood all at once other vampire entites only drinks blood from other entities if they are thirsty. At the point that the creatures blood has been used up there is a 1/1 chance that the creature dies or gets turned into a vampiric version of itself.
 
