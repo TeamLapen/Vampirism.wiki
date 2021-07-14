@@ -5,6 +5,7 @@
    * [Configuration](https://github.com/TeamLapen/Vampirism/wiki/Configuration)
    * [Mod Integration](https://github.com/TeamLapen/Vampirism/wiki/Mod-Integrations)
    * [Troubleshooting](https://github.com/TeamLapen/Vampirism/wiki/Troubleshooting)
+   * [Vampiric Creatures](https://github.com/TeamLapen/Vampirism/wiki/Vampiric-Creatures)
    * [Biteable Creatures](https://github.com/TeamLapen/Vampirism/wiki/Biteable-Creatures-Blood-Grinder)
    * [Structures](https://github.com/TeamLapen/Vampirism/wiki/Structures)
    * [Multiplayer](https://github.com/TeamLapen/Vampirism/wiki/Multiplayer)
