@@ -18,7 +18,10 @@
       * [Hunter Player Leveling](https://github.com/TeamLapen/Vampirism/wiki/Leveling-as-a-Hunter-Player)
       * [Vampire/Hunter Lord](https://github.com/TeamLapen/Vampirism/wiki/Vampire-Hunter-lord-and-minions)
       * [Skills](https://github.com/TeamLapen/Vampirism/wiki/Skills)
-* **Minecraft 1.7.10**
+
+<details><summary> <b>Minecraft 1.7.10</b></summary>
+
+
    * [Getting Started](https://github.com/TeamLapen/Vampirism/wiki/[1.7.10]-Getting-Started)
    * [Guide Book](https://github.com/TeamLapen/Vampirism/wiki/[1.7.10]-Guide-Book)
    * [Configuration](https://github.com/TeamLapen/Vampirism/wiki/[1.7.10]-Configuration)
@@ -32,3 +35,5 @@
       * [Vampire Player](https://github.com/TeamLapen/Vampirism/wiki/[1.7.10]-Vampire-Player-Features)
       * [Structures](https://github.com/TeamLapen/Vampirism/wiki/[1.7.10]-Structures)
       * [Weapons](https://github.com/TeamLapen/Vampirism/wiki/[1.7.10]-Weapons)
+
+</details>
