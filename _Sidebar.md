@@ -18,13 +18,14 @@
       * [Hunter Player Leveling](https://github.com/TeamLapen/Vampirism/wiki/Leveling-as-a-Hunter-Player)
       * [Vampire/Hunter Lord](https://github.com/TeamLapen/Vampirism/wiki/Vampire-Hunter-lord-and-minions)
       * [Skills](https://github.com/TeamLapen/Vampirism/wiki/Skills)
-      
-  * _Content_
-    * [Effects]()
-    * [Enchantments]()
-    * [Fluids]()
-    * [Refinements]()
-    * [Tasks]()
+   * _Content_
+      * [Effects](https://github.com/TeamLapen/Vampirism/wiki/Effects)
+      * [Enchantments](https://github.com/TeamLapen/Vampirism/wiki/Enchantments)
+      * [Fluids](https://github.com/TeamLapen/Vampirism/wiki/Fluids)
+      * [Refinements](https://github.com/TeamLapen/Vampirism/wiki/Refinements)
+      * [Tasks](https://github.com/TeamLapen/Vampirism/wiki/Tasks)
+      * [Blocks](https://github.com/TeamLapen/Vampirism/wiki/Blocks)
+      * [Items](https://github.com/TeamLapen/Vampirism/wiki/Items)
 
 
 <details><summary> <b>Minecraft 1.7.10</b></summary>
