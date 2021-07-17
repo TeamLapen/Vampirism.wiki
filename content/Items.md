@@ -310,6 +310,16 @@ On consumption reset all learned skills over time.
 ### Purified Garlic
 <img src="https://i.ibb.co/r4fj165/purified-garlic.png" alt="purified-garlic" border="0" width="100"/>
 
+
+<details><summary>recipes</summary>
+
+#### Alchemical Cauldron
+
+<img src="https://i.ibb.co/QYWkDjz/purified-garlic-recipe.png" alt="purified-garlic-recipe" border="0" /><br>
+<img src="https://i.ibb.co/wz6xzzC/purified-garlic-recipe-2.png" alt="purified-garlic-recipe-2" border="0" /><br>
+<img src="https://i.ibb.co/k6H6fsS/purified-garlic-recipe-3.png" alt="purified-garlic-recipe-3" border="0" /><br>
+</details>
+
 ### Soul Orb
 <img src="https://i.ibb.co/RBwqcfQ/soul-orb-vampire.png" alt="soul-orb-vampire" border="0" width="100"/>
 
