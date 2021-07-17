@@ -4,9 +4,43 @@
 <img src="https://i.ibb.co/37H78r5/vampire-amulet-3.png" alt="vampire-amulet-3" border="0" width="100"/>
 <img src="https://i.ibb.co/H41H3Xx/vampire-ring.png" alt="vampire-ring" border="0" width="100"/>
 <img src="https://i.ibb.co/vqdzpQv/vampire-obi-belt.png" alt="vampire-obi-belt" border="0" width="100"/>
+<p>
+
+Accessories are unique equipment for vampire player which can be equipped in the Vampirism Menu. They each have a special effect (see [Refinements]() for more information about these effects)
+
+<details><summary>how to aquire</summary>
+
+All accessories receive random refinements.
+
+
+##### Entity Loot
+- Vampire
+- Advanced Vampire
+- Hunter
+
+##### Chest Loot
+- Vampire Dungeon
+- Abandoned Mineshaft
+- Desert Pyramid
+- Jungle Temple
+- Stronghold Corridor
+- Stronghold Library
+</details>
 
 ### Alchemical Fire
 <img src="https://i.ibb.co/fGB5b8Y/alchemical-fire.png" alt="alchemical-fire" border="0" width="100"/>
+<p>
+
+Used in recipes or for placing Alchemical Fire.
+
+<details><summary>recipes</summary>
+
+#### Alchemical Cauldron
+
+<img src="https://i.ibb.co/ZM0CLjk/alchemical-fire-recipe-1.png" alt="alchemical-fire-recipe-1" border="0" /><br>
+<img src="https://i.ibb.co/Dpvqc7V/alchemical-fire-recipe-2.png" alt="alchemical-fire-recipe-2" border="0" /><br>
+<img src="https://i.ibb.co/kBgFbZP/alchemical-fire-recipe-3.png" alt="alchemical-fire-recipe-3" border="0" /><br>
+</details>
 
 ### Armor of Swiftness
 ##### Normal
@@ -15,11 +49,29 @@
 <img src="https://i.ibb.co/wzJVdsG/swiftness-legs-normal.png" alt="swiftness-legs-normal" border="0" width="100"/>
 <img src="https://i.ibb.co/zFqcWww/swiftness-feet-normal.png" alt="swiftness-feet-normal" border="0" width="100"/>
 
+<details><summary>how to aquire</summary>
+
+##### Crafting
+- crafted in Weapon Table
+
+##### Trading
+- trading with Hunter Expert villager
+</details>
+
 ##### Enhanced
 <img src="https://i.ibb.co/196vxr2/swiftness-head-enhanced.png" alt="swiftness-head-enhanced" border="0" width="100"/>
 <img src="https://i.ibb.co/BgWjyfr/swiftness-chest-enhanced.png" alt="swiftness-chest-enhanced" border="0" width="100"/>
 <img src="https://i.ibb.co/ScM78Qs/swiftness-legs-enhanced.png" alt="swiftness-legs-enhanced" border="0" width="100"/>
 <img src="https://i.ibb.co/dGyxw97/swiftness-feet-enhanced.png" alt="swiftness-feet-enhanced" border="0" width="100"/>
+
+<details><summary>how to aquire</summary>
+
+##### Crafting
+- crafted in Weapon Table
+
+##### Trading
+- trading with Hunter Expert villager
+</details>
 
 ##### Ultimate
 <img src="https://i.ibb.co/JjGJqJt/swiftness-head-ultimate.png" alt="swiftness-head-ultimate" border="0" width="100"/>
@@ -27,7 +79,29 @@
 <img src="https://i.ibb.co/K7jHV07/swiftness-legs-ultimate.png" alt="swiftness-legs-ultimate" border="0" width="100"/>
 <img src="https://i.ibb.co/0VtGQ58/swiftness-feet-ultimate.png" alt="swiftness-feet-ultimate" border="0" width="100"/>
 
+<details><summary>how to aquire</summary>
+
+##### Trading
+- trading with Hunter Expert villager
+
+##### Chest Loot
+- Hunter Trainer chest
+- Abandoned Mineshaft
+- Jungle Temple
+- Stronghold Corridor
+</details>
+
 ### Beacon Core
+<img src="https://i.ibb.co/TB67xgh/garlic-beacon-core.png" alt="garlic-beacon-core" border="0" height="100"/>
+<img src="https://i.ibb.co/nM6fHxR/garlic-beacon-core-enhanced.png" alt="garlic-beacon-core-enhanced" border="0" height="100"/>
+
+<details><summary>how to aquire</summary>
+
+##### Alchemical Cauldron<br>
+<img src="https://i.ibb.co/dQmxszS/beacon-core-recipe.png" alt="beacon-core-recipe" border="0" /><br>
+<img src="https://i.ibb.co/N6MTbrz/improved-beacon-core-recipe.png" alt="improved-beacon-core-recipe" border="0" /><br>
+</details>
+
 ### Blood Bottle
 <img src="https://i.ibb.co/StJhXK4/blood-bottle-0.png" alt="blood-bottle-0" border="0" width="100"/>
 <img src="https://i.ibb.co/DCwrFLt/blood-bottle-1.png" alt="blood-bottle-1" border="0" width="100"/>
@@ -39,12 +113,43 @@
 <img src="https://i.ibb.co/Xb0jt0S/blood-bottle-7.png" alt="blood-bottle-7" border="0" width="100"/>
 <img src="https://i.ibb.co/C7fVhT1/blood-bottle-8.png" alt="blood-bottle-8" border="0" width="100"/>
 <img src="https://i.ibb.co/sCCyLv9/blood-bottle-9.png" alt="blood-bottle-9" border="0" width="100"/>
+<p>
+
+Blood Bottle are used to store blood to drink or transport.
+
+Glass Bottles are automatically transformed into Blood Bottles and back when they are filled/emptied.
+
+<details><summary>disable autoconvert</summary>
+
+You can disable the automatic conversion of Glass Bottles to Blood Bottles by setting `autoConvertGlassBottles` in the common config to `false`. Then you must craft the bottles.
+
+
+</details>
 
 ### Blood Infused Iron Ingot
 <img src="https://i.ibb.co/YQ2FXvM/blood-infused-iron-ingot.png" alt="blood-infused-iron-ingot" border="0" width="100"/>
 <img src="https://i.ibb.co/rsWB4ns/blood-infused-enhanced-iron-ingot.png" alt="blood-infused-enhanced-iron-ingot" border="0" width="100"/>
+<p>
+
+Blood Infused Iron Ingots are used to craft Vampire Swords
+
+<details><summary>how to aquire</summary>
+
+##### Crafting
+- with 3 iron ingot and Pure Blood
+
+##### Trading
+- with vampire expert villager
+</details>
 
 ### Crossbow
+<img src="https://i.ibb.co/j5Ybqmq/crossbow.png" alt="crossbow" border="0" width="100"/>
+<img src="https://i.ibb.co/0Zn0Zck/double-crossbow.png" alt="double-crossbow" border="0" width="100"/>
+<img src="https://i.ibb.co/yNZggMD/enhanced-crossbow.png" alt="enhanced-crossbow" border="0" width="100"/>
+<img src="https://i.ibb.co/fqf6K5C/double-enhanced-crossbow.png" alt="double-enhanced-crossbow" border="0" width="100"/>
+<img src="https://i.ibb.co/X7Dq1JX/tech-crossbow.png" alt="tech-crossbow" border="0" width="100"/>
+<img src="https://i.ibb.co/2WjtgTH/tech-crossbow-enhanced.png" alt="tech-crossbow-enhanced" border="0" width="100"/>
+
 ### Crossbow Arrow
 <img src="https://i.ibb.co/hV411Vk/crossbow-arrow.png" alt="crossbow-arrow" border="0" width="100"/>
 <img src="https://i.ibb.co/dQ4MBBp/crossbow-arrow-vampire-killer.png" alt="crossbow-arrow-vampire-killer" border="0" width="100"/>
@@ -61,15 +166,31 @@
 
 ### Garlic Bread
 <img src="https://i.ibb.co/ThPf1h3/garlic-bread.png" alt="garlic-bread" border="0" width="100" />
+<p>
+
+Delicious bread
 
 ### Garlic Finder
 <img src="https://i.ibb.co/CP4TzLC/garlic-finder.png" alt="garlic-finder" border="0" width="100"/>
+<p>
+
+Detects Garlic Beacons when held in hand
 
 ### Guide Book
 <img src="https://i.ibb.co/x3b9Mvf/guidebook.png" alt="guidebook" border="0" width="100"/>
+<p>
 
+Vampirism's guide book if [GuideAPI](https://www.curseforge.com/minecraft/mc-mods/guide-api-village-and-pillage) is installed
 ### Heart Seeker
+<img src="https://i.ibb.co/G0T1MGv/heart-seeker-normal.png" alt="heart-seeker-normal" border="0" height="100"/>
+<img src="https://i.ibb.co/NWPgQ7S/heart-seeker-enhanced.png" alt="heart-seeker-enhanced" border="0" height="100"/>
+<img src="https://i.ibb.co/GTzNrDx/heart-seeker-ultimate.png" alt="heart-seeker-ultimate" border="0" height="100"/>
+
 ### Heart Striker
+<img src="https://i.ibb.co/nmK73jS/heart-striker-normal.png" alt="heart-striker-normal" border="0" height="100"/>
+<img src="https://i.ibb.co/pzfX7JR/heart-striker-enhanced.png" alt="heart-striker-enhanced" border="0" height="100"/>
+<img src="https://i.ibb.co/n1mjRwp/heart-striker-ultimate.png" alt="heart-striker-ultimate" border="0" height="100"/>
+
 ### Holy Water
 <img src="https://i.ibb.co/V91f1Rn/holy-water-normal.png" alt="holy-water-normal" border="0" width="100"/>
 <img src="https://i.ibb.co/7Y2cgWM/holy-water-enhanced.png" alt="holy-water-enhanced" border="0" width="100"/>
@@ -89,6 +210,8 @@
 <img src="https://i.ibb.co/GRJf16R/human-heart.png" alt="human-heart" border="0" width="100"/>
 
 ### Hunter Axe
+<img src="https://i.ibb.co/syWLnN0/hunter-axe.png" alt="hunter-axe" border="0" height="100"/>
+
 ### Hunter Coat
 ##### Normal
 <img src="https://i.ibb.co/gDnJnd0/hunter-coat-head-normal.png" alt="hunter-coat-head-normal" border="0" width="100"/>
@@ -113,9 +236,13 @@
 <img src="https://i.ibb.co/W31yL1F/hunter-hat-1.png" alt="hunter-hat-1" border="0" width="100"/>
 
 ### Hunter Intel
+<img src="https://i.ibb.co/PGfSpmy/hunter-book.png" alt="hunter-book" border="0" height="100"/>
+
 ### Infected Apple
 <img src="https://i.ibb.co/nRGy1DW/cure-apple.png" alt="cure-apple" border="0" width="100"/>
+<p>
 
+Cure vampiric creatures. For details see [here](https://github.com/TeamLapen/Vampirism/wiki/Vampiric-Creatures#curing-creatures).
 ### Injection
 <img src="https://i.ibb.co/7QMrb8W/injection-empty.png" alt="injection-empty" border="0" width="100"/>
 <img src="https://i.ibb.co/nfQLypc/injection-garlic.png" alt="injection-garlic" border="0" width="100"/>
@@ -123,6 +250,8 @@
 <img src="https://i.ibb.co/wYf3tCR/injection-zombie-blood.png" alt="injection-zombie-blood" border="0" width="100" />
 
 ### Minion Equipment
+
+With a Minion Equipment you can hire weak Vampire/Hunter entities as your minions.
 ##### Vampire
 <img src="https://i.ibb.co/XZshYBD/vampire-minion-binding.png" alt="vampire-minion-binding" border="0" width="100"/>
 
@@ -130,6 +259,7 @@
 <img src="https://i.ibb.co/WfcR2PB/hunter-minion-equipment.png" alt="hunter-minion-equipment" border="0" width="100"/>
 
 ### Minion Upgrade
+Increase minion level by 1. While you need better Minion Upgrades to reach higher minion levels, each Minion Upgrade is eligible for two level.
 ##### Vampire
 <img src="https://i.ibb.co/cc5kB2n/vampire-minion-upgrade-simple.png" alt="vampire-minion-upgrade-simple" border="0" width="100"/>
 <img src="https://i.ibb.co/Yt9c2Lj/vampire-minion-upgrade-enhanced.png" alt="vampire-minion-upgrade-enhanced" border="0" width="100"/>
@@ -140,7 +270,6 @@
 <img src="https://i.ibb.co/QFkMpqj/hunter-minion-upgrade-enhanced.png" alt="hunter-minion-upgrade-enhanced" border="0" width="100"/>
 <img src="https://i.ibb.co/dLPRkb6/hunter-minion-upgrade-special.png" alt="hunter-minion-upgrade-special" border="0" width="100"/>
 
-### Obi Belt
 ### Obsidian Armor of Hell
 ##### Normal
 <img src="https://i.ibb.co/D8znVK8/obsidian-armor-head-normal.png" alt="obsidian-armor-head-normal" border="0" width="100"/>
@@ -161,10 +290,16 @@
 <img src="https://i.ibb.co/mqkvzV3/obsidian-armor-feet-ultimate.png" alt="obsidian-armor-feet-ultimate" border="0" width="100"/>
 
 ### Pitchfork
+<img src="https://i.ibb.co/gRtp6bG/pitch-fork.png" alt="pitch-fork" border="0" height="100"/>
+
 ### Potion of Oblivion
 <img src="https://i.ibb.co/JppzmHX/oblivion-potion.png" alt="oblivion-potion" border="0" width="100"/>
+<p>
 
+On consumption reset all learned skills over time.
 ### Pure Salt
+<img src="https://i.ibb.co/nbDDB6d/holy-salt.png" alt="holy-salt" border="0" width="100"/>
+
 ### Pure Blood
 <img src="https://i.ibb.co/k6PcTZq/pure-blood-0.png" alt="pure-blood-0" border="0" width="100"/>
 <img src="https://i.ibb.co/gF0n6TS/pure-blood-1.png" alt="pure-blood-1" border="0" width="100"/>
@@ -175,13 +310,19 @@
 ### Purified Garlic
 <img src="https://i.ibb.co/r4fj165/purified-garlic.png" alt="purified-garlic" border="0" width="100"/>
 
-### Ring
 ### Soul Orb
 <img src="https://i.ibb.co/RBwqcfQ/soul-orb-vampire.png" alt="soul-orb-vampire" border="0" width="100"/>
 
 ### Stake
+<img src="https://i.ibb.co/74Ljbsp/stake.png" alt="stake" border="0" height="100"/>
+
 ### Umbrella
+<img src="https://i.ibb.co/xjdXGCR/umbrella.png" alt="umbrella" border="0" width="100"/>
+<p>
+
+Protects from the sun when held in hand. Config option `umbrella` must be enabled in common [config](https://github.com/TeamLapen/Vampirism/wiki/Configuration).
 ### Vampire Cloth
+Stylish vampire clothing that provides minimal protection but can be fully enchanted.
 ##### Hat
 <img src="https://i.ibb.co/G5wwc1N/vampire-clothing-hat.png" alt="vampire-clothing-hat" border="0" width="100"/>
 <img src="https://i.ibb.co/tJgLQtz/vampire-clothing-crown.png" alt="vampire-clothing-crown" border="0" width="100"/>
