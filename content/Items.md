@@ -1,5 +1,5 @@
 # Items
-
+TODO add descriptions and recipes
 ### Accessories
 <img src="https://i.ibb.co/37H78r5/vampire-amulet-3.png" alt="vampire-amulet-3" border="0" width="100"/>
 <img src="https://i.ibb.co/H41H3Xx/vampire-ring.png" alt="vampire-ring" border="0" width="100"/>
