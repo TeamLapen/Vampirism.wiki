@@ -1,5 +1,4 @@
 # Blocks
-TODO add description and recipes
 
 ### Alchemical Cauldron
 <img src="https://i.ibb.co/k94HJK8/alchemy-cauldron.png" alt="alchemy-cauldron" border="0" width="100" />
