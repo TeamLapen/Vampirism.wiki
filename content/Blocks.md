@@ -6,7 +6,7 @@
 <img src="https://i.ibb.co/bRQFgfz/alchemy-cauldron-fire-liquid.png" alt="alchemy-cauldron-fire-liquid" border="0" width="100" />
 <p>
 <details><summary>recipes</summary>
-<img src="https://i.ibb.co/17vPSXC/alchemical-cauldron-recipe.png" alt="alchemical-cauldron-recipe" border="0" />
+<img src="https://i.ibb.co/17vPSXC/alchemical-cauldron-recipe.png" alt="alchemical-cauldron-recipe" border="0" width="500"/>
 </details>
 
 ### Altar of Cleansing
@@ -16,8 +16,8 @@
 Leave the vampire faction by dying (in hardcore dying is disabled)
 <p>
 <details><summary>recipes</summary>
-<img src="https://i.ibb.co/HYdKmNH/altar-of-cleansing-recipe.png" alt="altar-of-cleansing-recipe" border="0" />
-<img src="https://i.ibb.co/QCPb4FV/altar-of-cleansing-recipe2.png" alt="altar-of-cleansing-recipe2" border="0" />
+<img src="https://i.ibb.co/HYdKmNH/altar-of-cleansing-recipe.png" alt="altar-of-cleansing-recipe" border="0" width="500"/>
+<img src="https://i.ibb.co/QCPb4FV/altar-of-cleansing-recipe2.png" alt="altar-of-cleansing-recipe2" border="0" width="500"/>
 </details>
 
 ### Altar of Infusion
@@ -27,7 +27,7 @@ Leave the vampire faction by dying (in hardcore dying is disabled)
 Altar for vampire leveling from 4 to 14 ([details](https://github.com/TeamLapen/Vampirism/wiki/Leveling-as-a-Vampire-Player#altar-of-infusion-to-reach-level-5))
 <p>
 <details><summary>recipes</summary>
-<img src="https://i.ibb.co/3m1BkHN/altar-of-infusion-recipe.png" alt="altar-of-infusion-recipe" border="0" />
+<img src="https://i.ibb.co/3m1BkHN/altar-of-infusion-recipe.png" alt="altar-of-infusion-recipe" border="0" width="500"/>
 </details>
 
 ### Altar of Inspiration
@@ -37,7 +37,7 @@ Altar for vampire leveling from 4 to 14 ([details](https://github.com/TeamLapen/
 Altar for vampire leveling until level 4 ([details](https://github.com/TeamLapen/Vampirism/wiki/Leveling-as-a-Vampire-Player#altar-of-inspiration-to-reach-level-2-4))
 <p>
 <details><summary>recipes</summary>
-<img src="https://i.ibb.co/42Cq4Nx/altar-of-inspiration-recipe.png" alt="altar-of-inspiration-recipe" border="0" />
+<img src="https://i.ibb.co/42Cq4Nx/altar-of-inspiration-recipe.png" alt="altar-of-inspiration-recipe" border="0" width="500"/>
 </details>
 
 ### Altar Pillar
@@ -53,17 +53,17 @@ Right-click the pillar to insert/extract inner blocks
 Necessary structure block for the infusion ritual ([details](https://github.com/TeamLapen/Vampirism/wiki/Leveling-as-a-Vampire-Player#altar-of-infusion-to-reach-level-5))
 <p>
 <details><summary>recipes</summary>
-<img src="https://i.ibb.co/FmCtV86/altar-pillar-recipe.png" alt="altar-pillar-recipe" border="0" />
+<img src="https://i.ibb.co/FmCtV86/altar-pillar-recipe.png" alt="altar-pillar-recipe" border="0" width="500"/>
 </details>
 
 ### Altar Tip
-<img src="https://i.ibb.co/BcJQqh6/altar-tip.png" alt="altar-tip" border="0" width="100" />
+<img src="https://i.ibb.co/BcJQqh6/altar-tip.png" alt="altar-tip" border="0" width="100" width="500"/>
 <p>
 
 Necessary structure block for the infusion ritual ([details](https://github.com/TeamLapen/Vampirism/wiki/Leveling-as-a-Vampire-Player#altar-of-infusion-to-reach-level-5))
 <p>
 <details><summary>recipes</summary>
-<img src="https://i.ibb.co/RhXvfC4/altar-tip-recipes.png" alt="altar-tip-recipes" border="0" />
+<img src="https://i.ibb.co/RhXvfC4/altar-tip-recipes.png" alt="altar-tip-recipes" border="0" width="500"/>
 </details>
 
 ### Blood Container
@@ -74,7 +74,7 @@ Necessary structure block for the infusion ritual ([details](https://github.com/
 Storage block for Blood or Impure Blood
 <p>
 <details><summary>recipes</summary>
-<img src="https://i.ibb.co/kmBd9LR/blood-container-recipe.png" alt="blood-container-recipe" border="0" />
+<img src="https://i.ibb.co/kmBd9LR/blood-container-recipe.png" alt="blood-container-recipe" border="0" width="500"/>
 </details>
 
 ### Blood Grinder
@@ -84,7 +84,7 @@ Storage block for Blood or Impure Blood
 Grind items containing blood into impure blood ([details](https://github.com/TeamLapen/Vampirism/wiki/Fluids#blood))
 <p>
 <details><summary>recipes</summary>
-<img src="https://i.ibb.co/QQ47sS2/blood-grinder-recipe.png" alt="blood-grinder-recipe" border="0" />
+<img src="https://i.ibb.co/QQ47sS2/blood-grinder-recipe.png" alt="blood-grinder-recipe" border="0" width="500"/>
 </details>
 
 ### Blood Pedestal
@@ -94,7 +94,7 @@ Grind items containing blood into impure blood ([details](https://github.com/Tea
 Charge and name vampire swords when supplied with blood.
 <p>
 <details><summary>recipes</summary>
-<img src="https://i.ibb.co/0FZNFBy/blood-pedestal-recipe.png" alt="blood-pedestal-recipe" border="0" />
+<img src="https://i.ibb.co/0FZNFBy/blood-pedestal-recipe.png" alt="blood-pedestal-recipe" border="0" width="500"/>
 </details>
 
 ### Blood Sieve
@@ -106,8 +106,9 @@ Filter Impure Blood or other fluids into drinkable blood ([details](https://gith
 
 <p>
 <details><summary>recipes</summary>
-<img src="https://i.ibb.co/PWMK3sb/blood-sieve-recipe.png" alt="blood-sieve-recipe" border="0" />
+<img src="https://i.ibb.co/PWMK3sb/blood-sieve-recipe.png" alt="blood-sieve-recipe" border="0" width="500"/>
 </details>
+
 ### Bloody Spruce Log
 <img src="https://i.ibb.co/xXr9w0z/bloody-spruce-log.png" alt="bloody-spruce-log" border="0" width="100" />
 <p>
@@ -127,7 +128,7 @@ Grows into a Bloody Spruce tree with Bloody Spruce Logs and Bloody Spruce Leaves
 Cosmetic item
 <p>
 <details><summary>recipes</summary>
-<img src="https://i.ibb.co/m0LWDWY/candelabra-recipe.png" alt="candelabra-recipe" border="0" />
+<img src="https://i.ibb.co/m0LWDWY/candelabra-recipe.png" alt="candelabra-recipe" border="0" width="500"/>
 </details>
 
 ### Chandelier
@@ -137,7 +138,7 @@ Cosmetic item
 Cosmetic item
 <p>
 <details><summary>recipes</summary>
-<img src="https://i.ibb.co/grSd2RX/chandelier-recipe.png" alt="chandelier-recipe" border="0" />
+<img src="https://i.ibb.co/grSd2RX/chandelier-recipe.png" alt="chandelier-recipe" border="0" width="500"/>
 </details>
 
 ### Coffin
@@ -147,7 +148,7 @@ Cosmetic item
 Sleeping place for vampire to skip the day
 <p>
 <details><summary>recipes</summary>
-<img src="https://i.ibb.co/WBV65df/coffin-recipe.png" alt="coffin-recipe" border="0" />
+<img src="https://i.ibb.co/WBV65df/coffin-recipe.png" alt="coffin-recipe" border="0" width="500"/>
 </details>
 
 ### Cross
@@ -157,7 +158,7 @@ Sleeping place for vampire to skip the day
 Cosmetic item
 <p>
 <details><summary>recipes</summary>
-<img src="https://i.ibb.co/pLjsx5Z/cross-recipe.png" alt="cross-recipe" border="0" />
+<img src="https://i.ibb.co/pLjsx5Z/cross-recipe.png" alt="cross-recipe" border="0" width="500"/>
 </details>
 
 ### Cursed Earth
@@ -173,7 +174,7 @@ Spawns in the Vampire Forest as ground
 Cosmetic item
 <p>
 <details><summary>recipes</summary>
-<img src="https://i.ibb.co/CP5W6hR/fire-place-recipe.png" alt="fire-place-recipe" border="0" />
+<img src="https://i.ibb.co/CP5W6hR/fire-place-recipe.png" alt="fire-place-recipe" border="0" width="500"/>
 </details>
 
 ### Garlic
@@ -192,8 +193,8 @@ Garlic Crop
 Garlic Diffuser releases garlic into the air
 <p>
 <details><summary>recipes</summary>
-<img src="https://i.ibb.co/HXHGp9c/garlic-diffuser-recipe.png" alt="garlic-diffuser-recipe" border="0" />
-<img src="https://i.ibb.co/MfFCVHH/garlic-diffuser-improved-recipe-png.png" alt="garlic-diffuser-improved-recipe-png" border="0" />
+<img src="https://i.ibb.co/HXHGp9c/garlic-diffuser-recipe.png" alt="garlic-diffuser-recipe" border="0" width="500"/>
+<img src="https://i.ibb.co/MfFCVHH/garlic-diffuser-improved-recipe-png.png" alt="garlic-diffuser-improved-recipe-png" border="0" width="500"/>
 </details>
 
 ### Hunter Table
@@ -204,17 +205,17 @@ Garlic Diffuser releases garlic into the air
 Leveling block hunter to level from 5 to 14
 <p>
 <details><summary>recipes</summary>
-<img src="https://i.ibb.co/PFdgWvB/hunter-table-recipe.png" alt="hunter-table-recipe" border="0" />
+<img src="https://i.ibb.co/PFdgWvB/hunter-table-recipe.png" alt="hunter-table-recipe" border="0" width="500"/>
 </details>
 
 ### Injection Chair
-<img src="https://i.ibb.co/Dfv9ggL/medchairbase.png" alt="medchairbase" border="0" width="100" />
+<img src="https://i.ibb.co/Dfv9ggL/medchairbase.png" alt="medchairbase" border="0" width="100" width="500"/>
 <p>
 
 Inject yourself some [injections](https://github.com/TeamLapen/Vampirism/wiki/Items#injection) here
 <p>
 <details><summary>recipes</summary>
-<img src="https://i.ibb.co/4WLw1MQ/injection-chair-recipe.png" alt="injection-chair-recipe" border="0" />
+<img src="https://i.ibb.co/4WLw1MQ/injection-chair-recipe.png" alt="injection-chair-recipe" border="0" width="500"/>
 </details>
 
 ### Leaves
@@ -231,7 +232,7 @@ Growing from Spruce trees in the Vampire Forest and Bloody Spruce trees.
 Hunter can brew stronger Potions
 <p>
 <details><summary>recipes</summary>
-<img src="https://i.ibb.co/nQt9k0X/potion-table-recipe.png" alt="potion-table-recipe" border="0" />
+<img src="https://i.ibb.co/nQt9k0X/potion-table-recipe.png" alt="potion-table-recipe" border="0" width="500"/>
 </details>
 
 ### Stone Bricks
@@ -246,12 +247,12 @@ Cosmetic item
 <p>
 <details>
   <summary>recipes</summary>
-  <img src="https://i.ibb.co/CVGLqrC/stone-bricks-recipe.png" alt="stone-bricks-recipe" border="0" />
-  <img src="https://i.ibb.co/pWYdnpP/purple-stone-bricks-recipe.png" alt="purple-stone-bricks-recipe" border="0" />
-  <img src="https://i.ibb.co/8Dxq6Yz/dark-stone-bricks-recipe.png" alt="dark-stone-bricks-recipe" border="0" />
-  <img src="https://i.ibb.co/hYJrj2W/dark-stone-bricks-recipe-2.png" alt="dark-stone-bricks-recipe-2" border="0" />
-  <img src="https://i.ibb.co/GT0njXS/dark-stone-recipe.png" alt="dark-stone-recipe" border="0" />
-  <img src="https://i.ibb.co/CVGLqrC/stone-bricks-recipe.png" alt="stone-bricks-recipe" border="0" />
+  <img src="https://i.ibb.co/CVGLqrC/stone-bricks-recipe.png" alt="stone-bricks-recipe" border="0" width="500"/>
+  <img src="https://i.ibb.co/pWYdnpP/purple-stone-bricks-recipe.png" alt="purple-stone-bricks-recipe" border="0" width="500"/>
+  <img src="https://i.ibb.co/8Dxq6Yz/dark-stone-bricks-recipe.png" alt="dark-stone-bricks-recipe" border="0" width="500"/>
+  <img src="https://i.ibb.co/hYJrj2W/dark-stone-bricks-recipe-2.png" alt="dark-stone-bricks-recipe-2" border="0" width="500"/>
+  <img src="https://i.ibb.co/GT0njXS/dark-stone-recipe.png" alt="dark-stone-recipe" border="0" width="500"/>
+  <img src="https://i.ibb.co/CVGLqrC/stone-bricks-recipe.png" alt="stone-bricks-recipe" border="0" width="500"/>
 </details>
 
 ### Stone Slaps
@@ -263,9 +264,9 @@ Cosmetic item
 Cosmetic item
 <p>
 <details><summary>recipes</summary>
-<img src="https://i.ibb.co/6yrH9GD/dark-stone-slab-recipe.png" alt="dark-stone-slab-recipe" border="0" />
-<img src="https://i.ibb.co/2srD0WS/dark-stone-bricks-slab-recipe.png" alt="dark-stone-bricks-slab-recipe"border="0" />
-<img src="https://i.ibb.co/cD27BcL/purple-brick-slab-recipe.png" alt="purple-brick-slab-recipe" border="0" />
+<img src="https://i.ibb.co/6yrH9GD/dark-stone-slab-recipe.png" alt="dark-stone-slab-recipe" border="0" width="500"/>
+<img src="https://i.ibb.co/2srD0WS/dark-stone-bricks-slab-recipe.png" alt="dark-stone-bricks-slab-recipe"border="0" width="500"/>
+<img src="https://i.ibb.co/cD27BcL/purple-brick-slab-recipe.png" alt="purple-brick-slab-recipe" border="0" width="500"/>
 </details>
 
 ### Stone Stairs
@@ -277,9 +278,9 @@ Cosmetic item
 Cosmetic item
 <p>
 <details><summary>recipes</summary>
-<img src="https://i.ibb.co/hXkMWW9/dark-stone-stairs-recipe.png" alt="dark-stone-stairs-recipe" border="0" />
-<img src="https://i.ibb.co/pn8Zy4J/dark-brick-stairs-recipe.png" alt="dark-brick-stairs-recipe" border="0" />
-<img src="https://i.ibb.co/LYnHb1b/purple-brick-stairs-recipe.png" alt="purple-brick-stairs-recipe" border="0" />
+<img src="https://i.ibb.co/hXkMWW9/dark-stone-stairs-recipe.png" alt="dark-stone-stairs-recipe" border="0" width="500"/>
+<img src="https://i.ibb.co/pn8Zy4J/dark-brick-stairs-recipe.png" alt="dark-brick-stairs-recipe" border="0" width="500"/>
+<img src="https://i.ibb.co/LYnHb1b/purple-brick-stairs-recipe.png" alt="purple-brick-stairs-recipe" border="0" width="500"/>
 </details>
 
 ### Sunscreen Beacon
@@ -307,8 +308,8 @@ Fragile Village Totems (can be found in villages) do not drop an item on destruc
 <p>
 <details>
   <summary>recipes</summary>
-  <img src="https://i.ibb.co/0CmDfc0/totem-base-recipe.png" alt="totem-base-recipe" border="0" />
-  <img src="https://i.ibb.co/1rjtmMM/totem-top-recipe.png" alt="totem-top-recipe" border="0" />
+  <img src="https://i.ibb.co/0CmDfc0/totem-base-recipe.png" alt="totem-base-recipe" border="0" width="500"/>
+  <img src="https://i.ibb.co/1rjtmMM/totem-top-recipe.png" alt="totem-top-recipe" border="0" width="500"/>
 </details>
 
 ### Weapon Table
@@ -320,5 +321,5 @@ Forge hunter equipment, weapons and armor
 <p>
 <details>
   <summary>recipe</summary>
-  <img src="https://i.ibb.co/WHzTysd/weapon-table-recipe.png" alt="weapon-table-recipe" border="0" />
+  <img src="https://i.ibb.co/WHzTysd/weapon-table-recipe.png" alt="weapon-table-recipe" border="0" width="500"/>
 </details>
