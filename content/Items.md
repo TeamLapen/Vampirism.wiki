@@ -6,7 +6,7 @@ Recipes may be outdated. Just Enough items is recommend
 <img src="https://i.ibb.co/vqdzpQv/vampire-obi-belt.png" alt="vampire-obi-belt" border="0" width="100"/>
 <p>
 
-Accessories are unique equipment for vampire player which can be equipped in the Vampirism Menu. They each have a special effect (see [Refinements]() for more information about these effects)
+Accessories are unique equipment for vampire player which can be equipped in the Vampirism Menu. They each have a special effect (see [Refinements](https://github.com/TeamLapen/Vampirism/wiki/Refinements) for more information about these effects)
 
 <details><summary>how to acquire</summary>
 
