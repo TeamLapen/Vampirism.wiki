@@ -1,4 +1,10 @@
 ## FAQ
+#### I want more skillpoints
+There are two ways of having more skillpoints by changinc config values:
+1) You can increase the `skillPointsPerLevel` value in the `vampirism-balance.toml` (eg. to 1.5 to have enough skillpoint on lvl 14 to unlock all skills)
+2) You can set the `unlockAllSkills` value in the `vampirism-server.toml` to `true` to be able to unlock all skills on max level
+
+If you are more interested in a general powerup for vampires you can install the [Vampirism Godly](https://www.curseforge.com/minecraft/mc-mods/godly-vampirism) Mod. It automatically increases the `skillPointsPerLevel` value
 #### I can't bite/feed
 1) Make sure the keybinding is not blocked by another mod
 2) Check if a red fang icon is displayed when looking at the entity
