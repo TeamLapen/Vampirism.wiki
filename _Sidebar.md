@@ -18,6 +18,7 @@
       * [Hunter Player Leveling](https://github.com/TeamLapen/Vampirism/wiki/Leveling-as-a-Hunter-Player)
       * [Vampire/Hunter Lord](https://github.com/TeamLapen/Vampirism/wiki/Vampire-Hunter-lord-and-minions)
       * [Skills](https://github.com/TeamLapen/Vampirism/wiki/Skills)
+      * [Faction Raids](https://github.com/TeamLapen/Vampirism/wiki/Faction-Raids)
    * _Content_
       * [Effects](https://github.com/TeamLapen/Vampirism/wiki/Effects)
       * [Enchantments](https://github.com/TeamLapen/Vampirism/wiki/Enchantments)
