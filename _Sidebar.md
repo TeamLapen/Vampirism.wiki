@@ -5,8 +5,6 @@
    * [Configuration](https://github.com/TeamLapen/Vampirism/wiki/Configuration)
    * [Mod Integration](https://github.com/TeamLapen/Vampirism/wiki/Mod-Integrations)
    * [Troubleshooting](https://github.com/TeamLapen/Vampirism/wiki/Troubleshooting)
-   * [Vampiric Creatures](https://github.com/TeamLapen/Vampirism/wiki/Vampiric-Creatures)
-   * [Biteable Creatures](https://github.com/TeamLapen/Vampirism/wiki/Biteable-Creatures-Blood-Grinder)
    * [Structures](https://github.com/TeamLapen/Vampirism/wiki/Structures)
    * [Multiplayer](https://github.com/TeamLapen/Vampirism/wiki/Multiplayer)
    * [Commands and Cheats](https://github.com/TeamLapen/Vampirism/wiki/Commands-and-Cheats)
@@ -19,6 +17,8 @@
       * [Vampire/Hunter Lord](https://github.com/TeamLapen/Vampirism/wiki/Vampire-Hunter-lord-and-minions)
       * [Skills](https://github.com/TeamLapen/Vampirism/wiki/Skills)
       * [Faction Raids](https://github.com/TeamLapen/Vampirism/wiki/Faction-Raids)
+      * [Vampiric Creatures](https://github.com/TeamLapen/Vampirism/wiki/Vampiric-Creatures)
+      * [Biteable Creatures](https://github.com/TeamLapen/Vampirism/wiki/Biteable-Creatures-Blood-Grinder)
    * _Content_
       * [Effects](https://github.com/TeamLapen/Vampirism/wiki/Effects)
       * [Enchantments](https://github.com/TeamLapen/Vampirism/wiki/Enchantments)
