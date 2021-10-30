@@ -1,4 +1,4 @@
-Vampiric Creatures are vampire variants or normal creatures like cows, sheeps, pigs etc. They can naturally spawn in the Vampire Forest or can be turned by Vampires. While some creatures loose there functionality most will keep their behavior eg tamed horses.
+Vampiric Creatures are vampire variants or normal creatures like cows, sheeps, pigs etc. They can naturally spawn in the Vampire Forest or can be turned by Vampires. While some creatures lose their functionality most will keep their behavior eg tamed horses.
 
 (By default there are only vanilla creatures that can be turned if you want to add modded entities take a look [here](https://github.com/TeamLapen/Vampirism/wiki/Biteable-Creatures-Blood-Grinder#adding-a-new-convertible-creature))
 
