@@ -38,7 +38,7 @@ Blood charging speedup I
 Train vampire swords faster
 
 ## General Refinements
-There are 3 buffs und 3 debuffs of each following types
+There are 3 buffs and 3 de-buffs of each following types
 - Armor
 - Movement Speed
 - Health
