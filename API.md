@@ -14,6 +14,9 @@ Central access point for all kind of registries and random things
 Central location for all kind of static information/objects.  
 This includes e.g. the faction objects of vampires and hunters, attributes, DamageSources, constants ...  
 
+#### VIngameOverlays
+Central access point for IIngameOverlays
+
 ### Examples
 Checkout this example project: https://github.com/TeamLapen/VampirismAPIExample
 
