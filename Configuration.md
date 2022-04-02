@@ -44,6 +44,15 @@ To find out the id of the current biome use the F3 debug overlay.
 #### GUI overlay render location
 The position of the level indicator as well as the skill button can be changed in the client specific configuration.
 
+## Datapacks
+As Mojang pushes more and more towards datapack based content/configuration, Vampirism has to adapt to that. Therefore, some things are only configurable via datapacks. This is a bit more complicated, but at the same time more powerful. This affects e.g. recipes, blood values and parts of world generation
+
+To see things that can be configured via datapacks, have a look at the following two folders: [First](https://github.com/TeamLapen/Vampirism/tree/1.18/src/main/resources/data/vampirism) and [Second](https://github.com/TeamLapen/Vampirism/tree/1.18/src/generated/resources/data/vampirism). Make sure to select the correct version branch.
+
+For datapack creation in general checkout the [Minecraft Wiki](https://minecraft.fandom.com/wiki/Tutorials/Creating_a_data_pack).
+
+There also is an example datapack [here](https://github.com/TeamLapen/VampirismDatapackExamples).
+
 
 ## Permissions
 Using appropriate server mods/plugins certain actions can also be controlled with permissions.  
