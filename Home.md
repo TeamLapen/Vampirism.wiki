@@ -131,8 +131,8 @@ See the Curseforge page for a more complete description: [Here](https://www.curs
 <img src="https://image.ibb.co/nepxqL/vampirism-title2.png" width="1000">
 
 
-## Minecraft 1.16 (and 1.9, 1.10, 1.12, 1.14, 1.15)
-The version for Minecraft 1.16 is currently under active development.  
+## Minecraft 1.18/1.16 (and 1.9, 1.10, 1.12, 1.14, 1.15, 1.17)
+The versions for Minecraft 1.16 and 1.18 are currently under active development.  
 This wiki might be out-of-date sometimes.
 But there is a in-game guide book (if you have [Guide-API](https://www.curseforge.com/minecraft/mc-mods/guide-api)(1.12) or [Guide-API-VP](https://www.curseforge.com/minecraft/mc-mods/guide-api-village-and-pillage)(1.14+) installed).
 It might also be helpful to install [Just Enough Items](http://minecraft.curseforge.com/projects/just-enough-items-jei) to be able to see the recipes. 
