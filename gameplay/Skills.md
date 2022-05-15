@@ -5,6 +5,18 @@ How to open the Skill menu:
 
 * **pre Vampirism 1.8:** press 'P' (Check your key-bindings)
 * **Vampirism 1.8+:** press 'P' (Check your key-bindings) to open the Vampirism menu and then press the Skill menu button
+
+### Skillpoints
+If you want more skill points there are two ways:
+
+#### Unlock all skills on max level
+Therefor you must edit the `allSkillsAtMaxLevel` option in the server config to true.
+
+#### Get multiple skill points on levelup
+Here you can increase the `skillPointsPerLevel` value in the balance config.
+
+#### Install Vampirism Godly
+You can install https://www.curseforge.com/minecraft/mc-mods/godly-vampirism, it automatically increases the `skillPointsPerLevel`.
  
 ### _Vampire Skills:_
 
