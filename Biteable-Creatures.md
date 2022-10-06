@@ -1,1 +1,0 @@
-See [https://github.com/TeamLapen/Vampirism/wiki/Biteable-Creatures-Blood-Grinder](https://github.com/TeamLapen/Vampirism/wiki/Biteable-Creatures-Blood-Grinder)
